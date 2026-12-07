@@ -4,6 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        k = sorted(list(set(nums)))
-        nums[:len(k)] = k
-        return len(k)
+        for i in nums:
+            while nums.count(i)>1:
+                nums.remove(i)
+        
