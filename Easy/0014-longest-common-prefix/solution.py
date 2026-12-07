@@ -4,18 +4,22 @@ class Solution(object):
         :type strs: List[str]
         :rtype: str
         """
-        res=[]
+        s=[]
         freq={}
-        common=[]
+        cs=[]
         for i in strs:
             for j in range(1,len(i)+1):
-                res.append(i[0:j])
-                
-        for i in res:
+                s.append(i[0:j])            
+        for i in s:
             freq[i]=freq.get(i,0)+1
             if(freq[i]==len(strs)):
-                 common.append(i)
-        return max(common, key=len) if common else ""
+                cs.append(i)
+        if len(cs)==0:
+            return ""
+        else:
+            return max(cs)
+        
+        
 
 
 
