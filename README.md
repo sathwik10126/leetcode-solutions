@@ -35,7 +35,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Python | 2026-12-07 | [folder](Easy/0014-longest-common-prefix/) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Python | 2026-06-24 | [folder](Easy/0020-valid-parentheses/) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Python | 2026-10-27 | [folder](Easy/0021-merge-two-sorted-lists/) |
-| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Python | 2026-08-17 | [folder](Easy/0026-remove-duplicates-from-sorted-array/) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Python | 2026-12-07 | [folder](Easy/0026-remove-duplicates-from-sorted-array/) |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Python | 2026-06-23 | [folder](Easy/0027-remove-element/) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Python | 2026-11-21 | [folder](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Python | 2026-06-20 | [folder](Easy/0035-search-insert-position/) |
