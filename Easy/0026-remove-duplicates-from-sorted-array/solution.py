@@ -4,7 +4,10 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        for i in nums:
-            while nums.count(i)>1:
-                nums.remove(i)
-        
+        start=0
+        for i in range(len(nums)):
+            if nums[i]!=nums[start]:
+                start+=1
+                nums[i],nums[start]=nums[start],nums[i]
+                
+        return start+1
