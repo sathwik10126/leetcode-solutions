@@ -7,13 +7,13 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 103 | 105 |
-| Medium | 86 | 86 |
+| Medium | 86 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **195** | **197** |
+| **Total** | **195** | **198** |
 
 195 problem(s), 195 solution file(s) in this repository.
-LeetCode solved count verified on 2026-11-28.
-> 2 solved problem(s) are not in this repository yet.
+LeetCode solved count verified on 2026-12-07.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
@@ -32,7 +32,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 |---|---------|-------------|-----------|------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Python | 2026-07-01 | [folder](Easy/0001-two-sum/) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Python | 2026-06-18 | [folder](Easy/0009-palindrome-number/) |
-| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Python | 2026-06-26 | [folder](Easy/0014-longest-common-prefix/) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Python | 2026-12-07 | [folder](Easy/0014-longest-common-prefix/) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Python | 2026-06-24 | [folder](Easy/0020-valid-parentheses/) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Python | 2026-10-27 | [folder](Easy/0021-merge-two-sorted-lists/) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Python | 2026-08-17 | [folder](Easy/0026-remove-duplicates-from-sorted-array/) |
