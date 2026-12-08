@@ -5,8 +5,9 @@ class Solution(object):
         :type val: int
         :rtype: int
         """
-        x=nums.count(val)
-        for i in range(x):
-            nums.remove(val)
-        return len(nums)
-        
+        l=0
+        for i in nums:
+            if i !=val:
+                nums[l]=i
+                l+=1
+        return l
