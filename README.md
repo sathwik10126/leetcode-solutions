@@ -6,27 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 105 | 105 |
+| Easy | 106 | 105 |
 | Medium | 86 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **197** | **198** |
+| **Total** | **198** | **198** |
 
-197 problem(s), 197 solution file(s) in this repository.
+198 problem(s), 198 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-08.
-> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 195 |
+| Python | 196 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (105)</summary>
+<details><summary><b>Easy</b> (106)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -90,6 +89,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Python | 2026-11-28 | [folder](Easy/1207-unique-number-of-occurrences/) |
 | 1287 | [Element Appearing More Than 25% In Sorted Array](https://leetcode.com/problems/element-appearing-more-than-25-in-sorted-array/) | Python | 2026-09-25 | [folder](Easy/1287-element-appearing-more-than-25-in-sorted-array/) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Python | 2026-10-12 | [folder](Easy/1290-convert-binary-number-in-a-linked-list-to-integer/) |
+| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Python | 2026-12-08 | [folder](Easy/1295-find-numbers-with-even-number-of-digits/) |
 | 1317 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Python | 2026-06-23 | [folder](Easy/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) |
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Python | 2026-10-01 | [folder](Easy/1394-find-lucky-integer-in-an-array/) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Python | 2026-09-29 | [folder](Easy/1431-kids-with-the-greatest-number-of-candies/) |
