@@ -7,5 +7,6 @@ class Solution(object):
         num=dict()
         for i in nums:
             num[i] = num.get(i, 0) + 1
-        return max(num, key=num.get)
-        
+        for i in num:
+            if num[i]>(len(nums)//2):
+                return i
