@@ -4,12 +4,19 @@ class Solution(object):
         :type nums: List[int]
         :rtype: None Do not return anything, modify nums in-place instead.
         """
-        res=[]
-        for i in nums:
-            if i!=0:
-                res.append(i)
-        l=[0]*(len(nums)-len(res))
-        res=res+l
-        for i in range(len(nums)):
-            nums[i]=res[i]
+        l=0
+        r=1
+        while r<len(nums):
+            if nums[l]==0 and nums[r]!=0:
+                nums[l],nums[r]=nums[r],nums[l]
+                l+=1
+                r+=1
+            elif nums[l]!=0:
+                l+=1
+                r+=1
+            else:
+                r+=1
             
+        
+        
+
