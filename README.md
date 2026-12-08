@@ -65,7 +65,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Python | 2026-06-25 | [folder](Easy/0242-valid-anagram/) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Python | 2026-06-19 | [folder](Easy/0258-add-digits/) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Python | 2026-09-16 | [folder](Easy/0268-missing-number/) |
-| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Python | 2026-06-23 | [folder](Easy/0283-move-zeroes/) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Python | 2026-12-08 | [folder](Easy/0283-move-zeroes/) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Python | 2026-06-17 | [folder](Easy/0326-power-of-three/) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Python | 2026-08-21 | [folder](Easy/0344-reverse-string/) |
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Python | 2026-10-08 | [folder](Easy/0345-reverse-vowels-of-a-string/) |
