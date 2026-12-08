@@ -53,7 +53,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Python | 2026-06-27 | [folder](Easy/0144-binary-tree-preorder-traversal/) |
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Python | 2026-06-27 | [folder](Easy/0145-binary-tree-postorder-traversal/) |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Python | 2026-06-26 | [folder](Easy/0160-intersection-of-two-linked-lists/) |
-| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Python | 2026-08-13 | [folder](Easy/0169-majority-element/) |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Python | 2026-12-08 | [folder](Easy/0169-majority-element/) |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Python | 2026-06-19 | [folder](Easy/0190-reverse-bits/) |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Python | 2026-08-19 | [folder](Easy/0191-number-of-1-bits/) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Python | 2026-10-28 | [folder](Easy/0206-reverse-linked-list/) |
