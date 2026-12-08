@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (109)
+## Array (110)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -79,6 +79,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1470 [Shuffle the Array](Easy/1470-shuffle-the-array/) - Easy
 - #1480 [Running Sum of 1d Array](Easy/1480-running-sum-of-1d-array/) - Easy
 - #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
+- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
 - #1695 [Maximum Erasure Value](Medium/1695-maximum-erasure-value/) - Medium
 - #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
 - #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
@@ -537,7 +538,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
-## Matrix (6)
+## Matrix (7)
 
 - #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
 - #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
@@ -545,6 +546,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #240 [Search a 2D Matrix II](Medium/0240-search-a-2d-matrix-ii/) - Medium
 - #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
 - #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
+- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
 
 ## Depth-First Search (5)
 
