@@ -98,7 +98,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Python | 2026-10-01 | [folder](Easy/1394-find-lucky-integer-in-an-array/) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Python | 2026-09-29 | [folder](Easy/1431-kids-with-the-greatest-number-of-candies/) |
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Python | 2026-08-16 | [folder](Easy/1464-maximum-product-of-two-elements-in-an-array/) |
-| 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Python | 2026-09-23 | [folder](Easy/1470-shuffle-the-array/) |
+| 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Python | 2026-12-08 | [folder](Easy/1470-shuffle-the-array/) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Python | 2026-09-04 | [folder](Easy/1480-running-sum-of-1d-array/) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python | 2026-08-22 | [folder](Easy/1512-number-of-good-pairs/) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Python | 2026-12-08 | [folder](Easy/1672-richest-customer-wealth/) |
