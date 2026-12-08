@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 103 | 105 |
+| Easy | 104 | 105 |
 | Medium | 86 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **195** | **198** |
+| **Total** | **196** | **198** |
 
-195 problem(s), 195 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-07.
-> 3 solved problem(s) are not in this repository yet.
+196 problem(s), 196 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-08.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 193 |
+| Python | 194 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (103)</summary>
+<details><summary><b>Easy</b> (104)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -97,6 +97,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Python | 2026-09-23 | [folder](Easy/1470-shuffle-the-array/) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Python | 2026-09-04 | [folder](Easy/1480-running-sum-of-1d-array/) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python | 2026-08-22 | [folder](Easy/1512-number-of-good-pairs/) |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Python | 2026-12-08 | [folder](Easy/1672-richest-customer-wealth/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python | 2026-06-19 | [folder](Easy/1732-find-the-highest-altitude/) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Python | 2026-09-26 | [folder](Easy/1832-check-if-the-sentence-is-pangram/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | 2026-06-25 | [folder](Easy/1929-concatenation-of-array/) |
