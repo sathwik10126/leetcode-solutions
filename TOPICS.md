@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (115)
+## Array (116)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -53,6 +53,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #349 [Intersection of Two Arrays](Easy/0349-intersection-of-two-arrays/) - Easy
 - #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
+- #414 [Third Maximum Number](Easy/0414-third-maximum-number/) - Easy
 - #448 [Find All Numbers Disappeared in an Array](Easy/0448-find-all-numbers-disappeared-in-an-array/) - Easy
 - #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
 - #485 [Max Consecutive Ones](Easy/0485-max-consecutive-ones/) - Easy
@@ -280,7 +281,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2441 [Largest Positive Integer That Exists With Its Negative](Easy/2441-largest-positive-integer-that-exists-with-its-negative/) - Easy
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Sorting (30)
+## Sorting (31)
 
 - #15 [3Sum](Medium/0015-3sum/) - Medium
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
@@ -299,6 +300,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #349 [Intersection of Two Arrays](Easy/0349-intersection-of-two-arrays/) - Easy
 - #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
 - #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
+- #414 [Third Maximum Number](Easy/0414-third-maximum-number/) - Easy
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
