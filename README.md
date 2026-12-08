@@ -79,7 +79,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | 2026-06-24 | [folder](Easy/0504-base-7/) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python | 2026-06-17 | [folder](Easy/0509-fibonacci-number/) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Python | 2026-09-01 | [folder](Easy/0557-reverse-words-in-a-string-iii/) |
-| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python | 2026-09-04 | [folder](Easy/0643-maximum-average-subarray-i/) |
+| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python | 2026-12-08 | [folder](Easy/0643-maximum-average-subarray-i/) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Python | 2026-10-23 | [folder](Easy/0682-baseball-game/) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python | 2026-09-12 | [folder](Easy/0704-binary-search/) |
