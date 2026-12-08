@@ -4,5 +4,5 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        return nums+nums
-        
+        n1=nums
+        return nums+n1
