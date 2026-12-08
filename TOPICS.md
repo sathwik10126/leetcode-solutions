@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (114)
+## Array (115)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -56,6 +56,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #448 [Find All Numbers Disappeared in an Array](Easy/0448-find-all-numbers-disappeared-in-an-array/) - Easy
 - #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
 - #485 [Max Consecutive Ones](Easy/0485-max-consecutive-ones/) - Easy
+- #605 [Can Place Flowers](Easy/0605-can-place-flowers/) - Easy
 - #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
 - #704 [Binary Search](Easy/0704-binary-search/) - Easy
@@ -514,11 +515,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
-## Greedy (8)
+## Greedy (9)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
 - #55 [Jump Game](Medium/0055-jump-game/) - Medium
 - #179 [Largest Number](Medium/0179-largest-number/) - Medium
+- #605 [Can Place Flowers](Easy/0605-can-place-flowers/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
 - #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
