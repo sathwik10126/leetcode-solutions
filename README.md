@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 109 | 105 |
+| Easy | 110 | 105 |
 | Medium | 86 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **201** | **198** |
+| **Total** | **202** | **198** |
 
-201 problem(s), 201 solution file(s) in this repository.
+202 problem(s), 202 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-08.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 199 |
+| Python | 200 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (109)</summary>
+<details><summary><b>Easy</b> (110)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -74,6 +74,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Python | 2026-06-26 | [folder](Easy/0387-first-unique-character-in-a-string/) |
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Python | 2026-11-01 | [folder](Easy/0389-find-the-difference/) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python | 2026-09-15 | [folder](Easy/0392-is-subsequence/) |
+| 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Python | 2026-12-08 | [folder](Easy/0414-third-maximum-number/) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Python | 2026-12-08 | [folder](Easy/0448-find-all-numbers-disappeared-in-an-array/) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python | 2026-10-08 | [folder](Easy/0485-max-consecutive-ones/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | 2026-06-24 | [folder](Easy/0504-base-7/) |
