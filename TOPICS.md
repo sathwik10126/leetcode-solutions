@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (112)
+## Array (113)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -59,6 +59,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
 - #704 [Binary Search](Easy/0704-binary-search/) - Easy
 - #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
+- #724 [Find Pivot Index](Easy/0724-find-pivot-index/) - Easy
 - #852 [Peak Index in a Mountain Array](Medium/0852-peak-index-in-a-mountain-array/) - Medium
 - #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
 - #875 [Koko Eating Bananas](Medium/0875-koko-eating-bananas/) - Medium
@@ -410,6 +411,22 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
 - #3314 [Construct the Minimum Bitwise Array I](Easy/3314-construct-the-minimum-bitwise-array-i/) - Easy
 
+## Prefix Sum (13)
+
+- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
+- #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
+- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
+- #724 [Find Pivot Index](Easy/0724-find-pivot-index/) - Easy
+- #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
+- #1423 [Maximum Points You Can Obtain from Cards](Medium/1423-maximum-points-you-can-obtain-from-cards/) - Medium
+- #1480 [Running Sum of 1d Array](Easy/1480-running-sum-of-1d-array/) - Easy
+- #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
+- #2640 [Find the Score of All Prefixes of an Array](Medium/2640-find-the-score-of-all-prefixes-of-an-array/) - Medium
+- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
+- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+- #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
+- #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
+
 ## Sliding Window (13)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -439,21 +456,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
-- #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
-
-## Prefix Sum (12)
-
-- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
-- #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
-- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
-- #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
-- #1423 [Maximum Points You Can Obtain from Cards](Medium/1423-maximum-points-you-can-obtain-from-cards/) - Medium
-- #1480 [Running Sum of 1d Array](Easy/1480-running-sum-of-1d-array/) - Easy
-- #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
-- #2640 [Find the Score of All Prefixes of an Array](Medium/2640-find-the-score-of-all-prefixes-of-an-array/) - Medium
-- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
-- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
-- #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
 ## Recursion (12)
