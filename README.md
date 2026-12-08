@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 106 | 105 |
+| Easy | 107 | 105 |
 | Medium | 86 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **198** | **198** |
+| **Total** | **199** | **198** |
 
-198 problem(s), 198 solution file(s) in this repository.
+199 problem(s), 199 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-08.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 196 |
+| Python | 197 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (106)</summary>
+<details><summary><b>Easy</b> (107)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -82,6 +82,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Python | 2026-10-23 | [folder](Easy/0682-baseball-game/) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python | 2026-09-12 | [folder](Easy/0704-binary-search/) |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Python | 2026-12-08 | [folder](Easy/0724-find-pivot-index/) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Python | 2026-07-02 | [folder](Easy/0867-transpose-matrix/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | 2026-10-26 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python | 2026-10-16 | [folder](Easy/0905-sort-array-by-parity/) |
