@@ -4,13 +4,13 @@ class Solution(object):
         :type accounts: List[List[int]]
         :rtype: int
         """
-        r=[]
+        ans=0
         for i in accounts:
             s=0
             l=0
             while l<len(i):
                 s+=i[l]
                 l+=1
-            r.append(s)
-        return max(r)
+            ans=max(ans,s)
+        return ans
         
