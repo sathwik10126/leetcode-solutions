@@ -5,12 +5,13 @@ class Solution(object):
         :type n: int
         :rtype: List[int]
         """
-        res=[]
-        l=0
-        r=n
-        while l<n:
-            res.append(nums[l])
-            l+=1
-            res.append(nums[r])
-            r+=1
-        return res        
+       
+        x = nums[:n]
+        y = nums[n:]
+        ans = []
+
+        for i in range(n):
+            ans.append(x[i])
+            ans.append(y[i])
+
+        return ans
