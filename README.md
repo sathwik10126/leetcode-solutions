@@ -43,7 +43,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Python | 2026-06-27 | [folder](Easy/0067-add-binary/) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Python | 2026-06-20 | [folder](Easy/0069-sqrtx/) |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Python | 2026-06-27 | [folder](Easy/0083-remove-duplicates-from-sorted-list/) |
-| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Python | 2026-11-04 | [folder](Easy/0088-merge-sorted-array/) |
+| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Python | 2026-12-08 | [folder](Easy/0088-merge-sorted-array/) |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Python | 2026-06-27 | [folder](Easy/0094-binary-tree-inorder-traversal/) |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Python | 2026-10-31 | [folder](Easy/0100-same-tree/) |
 | 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Python | 2026-10-31 | [folder](Easy/0101-symmetric-tree/) |
@@ -76,7 +76,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python | 2026-09-15 | [folder](Easy/0392-is-subsequence/) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Python | 2026-12-08 | [folder](Easy/0414-third-maximum-number/) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Python | 2026-12-08 | [folder](Easy/0448-find-all-numbers-disappeared-in-an-array/) |
-| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python | 2026-10-08 | [folder](Easy/0485-max-consecutive-ones/) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python | 2026-12-08 | [folder](Easy/0485-max-consecutive-ones/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | 2026-06-24 | [folder](Easy/0504-base-7/) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python | 2026-06-17 | [folder](Easy/0509-fibonacci-number/) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Python | 2026-09-01 | [folder](Easy/0557-reverse-words-in-a-string-iii/) |
