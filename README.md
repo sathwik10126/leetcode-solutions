@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 110 | 113 |
-| Medium | 86 | 87 |
+| Medium | 87 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **202** | **206** |
+| **Total** | **203** | **206** |
 
-202 problem(s), 202 solution file(s) in this repository.
+203 problem(s), 203 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-09.
-> 4 solved problem(s) are not in this repository yet.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 200 |
+| Python | 201 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -143,7 +143,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (86)</summary>
+<details><summary><b>Medium</b> (87)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -205,6 +205,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Python | 2026-09-11 | [folder](Medium/0912-sort-an-array/) |
 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Python | 2026-10-06 | [folder](Medium/0921-minimum-add-to-make-parentheses-valid/) |
 | 946 | [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Python | 2026-09-29 | [folder](Medium/0946-validate-stack-sequences/) |
+| 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Python | 2026-12-09 | [folder](Medium/1004-max-consecutive-ones-iii/) |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/) | Python | 2026-11-06 | [folder](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) |
 | 1052 | [Grumpy Bookstore Owner](https://leetcode.com/problems/grumpy-bookstore-owner/) | Python | 2026-09-20 | [folder](Medium/1052-grumpy-bookstore-owner/) |
 | 1208 | [Get Equal Substrings Within Budget](https://leetcode.com/problems/get-equal-substrings-within-budget/) | Python | 2026-09-18 | [folder](Medium/1208-get-equal-substrings-within-budget/) |
