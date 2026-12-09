@@ -5,23 +5,18 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
-        l = 0
-        ri = 0
-        c = 0
-        r = []
-        max_c = 0
-
-        while ri < len(s):
-            if s[ri] in "aeiou":
-                c += 1
-
-            if ri - l + 1 == k:
-                max_c = max(max_c, c)
+        c=0
+        l=0
+        mc=0
+        for i in range(len(s)):
+            if s[i] in "aeiou":
+                c+=1
+            if i-l+1==k:
+                mc=max(mc,c)
                 if s[l] in "aeiou":
-                    c -= 1
-                l += 1
+                    c-=1
+                l+=1
+            
+        return mc
 
-            ri += 1
-
-        return(max_c)
-    
+            
