@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 110 | 113 |
-| Medium | 87 | 87 |
+| Medium | 88 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **203** | **206** |
+| **Total** | **204** | **206** |
 
-203 problem(s), 203 solution file(s) in this repository.
+204 problem(s), 204 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-09.
-> 3 solved problem(s) are not in this repository yet.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 201 |
+| Python | 202 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -143,7 +143,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (87)</summary>
+<details><summary><b>Medium</b> (88)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -202,6 +202,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python | 2026-09-18 | [folder](Medium/0713-subarray-product-less-than-k/) |
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Python | 2026-06-20 | [folder](Medium/0852-peak-index-in-a-mountain-array/) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Python | 2026-06-23 | [folder](Medium/0875-koko-eating-bananas/) |
+| 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Python | 2026-12-09 | [folder](Medium/0904-fruit-into-baskets/) |
 | 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Python | 2026-09-11 | [folder](Medium/0912-sort-an-array/) |
 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Python | 2026-10-06 | [folder](Medium/0921-minimum-add-to-make-parentheses-valid/) |
 | 946 | [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Python | 2026-09-29 | [folder](Medium/0946-validate-stack-sequences/) |
