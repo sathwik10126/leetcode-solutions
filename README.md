@@ -6,13 +6,14 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 110 | 105 |
+| Easy | 110 | 113 |
 | Medium | 86 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **202** | **198** |
+| **Total** | **202** | **206** |
 
 202 problem(s), 202 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-08.
+LeetCode solved count verified on 2026-12-09.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
@@ -211,7 +212,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1344 | [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | Python | 2026-06-18 | [folder](Medium/1344-angle-between-hands-of-a-clock/) |
 | 1423 | [Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/) | Python | 2026-09-21 | [folder](Medium/1423-maximum-points-you-can-obtain-from-cards/) |
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python | 2026-10-23 | [folder](Medium/1441-build-an-array-with-stack-operations/) |
-| 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Python | 2026-09-04 | [folder](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) |
+| 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Python | 2026-12-09 | [folder](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) |
 | 1492 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | Python | 2026-11-15 | [folder](Medium/1492-the-kth-factor-of-n/) |
 | 1695 | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | Python | 2026-09-17 | [folder](Medium/1695-maximum-erasure-value/) |
 | 1833 | [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/) | Python | 2026-06-21 | [folder](Medium/1833-maximum-ice-cream-bars/) |
