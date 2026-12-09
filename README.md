@@ -148,7 +148,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Python | 2026-10-04 | [folder](Medium/0002-add-two-numbers/) |
-| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Python | 2026-11-03 | [folder](Medium/0003-longest-substring-without-repeating-characters/) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Python | 2026-12-09 | [folder](Medium/0003-longest-substring-without-repeating-characters/) |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Python3 | 2026-08-27 | [folder](Medium/0005-longest-palindromic-substring/) |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Python | 2026-06-17 | [folder](Medium/0007-reverse-integer/) |
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Python | 2026-08-28 | [folder](Medium/0008-string-to-integer-atoi/) |
