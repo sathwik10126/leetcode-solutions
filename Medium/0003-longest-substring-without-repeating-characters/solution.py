@@ -6,15 +6,15 @@ class Solution(object):
         """
         l=0
         ri=0
-        st=""
+        st=[]
         si=0
-        while ri<len(s):
-            
+        while ri<len(s):        
             while s[ri] in st:
-                st=st[1:]
+                st.remove(s[l])
                 l+=1
-            st=st+s[ri] 
-            si=max(si,len(st))
+            st.append(s[ri])
+            si=max(si,ri-l+1)
             ri+=1
         return si
+
         
