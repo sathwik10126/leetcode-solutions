@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 110 | 113 |
+| Easy | 111 | 113 |
 | Medium | 88 | 87 |
 | Hard | 6 | 6 |
-| **Total** | **204** | **206** |
+| **Total** | **205** | **206** |
 
-204 problem(s), 204 solution file(s) in this repository.
+205 problem(s), 205 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-09.
-> 2 solved problem(s) are not in this repository yet.
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 202 |
+| Python | 203 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (110)</summary>
+<details><summary><b>Easy</b> (111)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -72,6 +72,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Python | 2026-10-08 | [folder](Easy/0345-reverse-vowels-of-a-string/) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Python | 2026-09-14 | [folder](Easy/0349-intersection-of-two-arrays/) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Python | 2026-06-18 | [folder](Easy/0367-valid-perfect-square/) |
+| 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Python | 2026-12-09 | [folder](Easy/0383-ransom-note/) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Python | 2026-06-26 | [folder](Easy/0387-first-unique-character-in-a-string/) |
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Python | 2026-11-01 | [folder](Easy/0389-find-the-difference/) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python | 2026-09-15 | [folder](Easy/0392-is-subsequence/) |
