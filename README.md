@@ -7,20 +7,20 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 112 | 114 |
-| Medium | 89 | 89 |
+| Medium | 90 | 89 |
 | Hard | 6 | 6 |
-| **Total** | **207** | **209** |
+| **Total** | **208** | **209** |
 
-207 problem(s), 207 solution file(s) in this repository.
+208 problem(s), 208 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-10.
-> 2 solved problem(s) are not in this repository yet.
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 205 |
-| Python3 | 2 |
+| Python3 | 3 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -145,7 +145,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (89)</summary>
+<details><summary><b>Medium</b> (90)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -179,6 +179,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Python | 2026-10-17 | [folder](Medium/0142-linked-list-cycle-ii/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python | 2026-11-21 | [folder](Medium/0143-reorder-list/) |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Python | 2026-06-26 | [folder](Medium/0151-reverse-words-in-a-string/) |
+| 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Python3 | 2026-12-10 | [folder](Medium/0152-maximum-product-subarray/) |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Python | 2026-06-23 | [folder](Medium/0153-find-minimum-in-rotated-sorted-array/) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Python | 2026-09-22 | [folder](Medium/0155-min-stack/) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Python | 2026-09-06 | [folder](Medium/0162-find-peak-element/) |
