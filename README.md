@@ -168,7 +168,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Python | 2026-09-30 | [folder](Medium/0055-jump-game/) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Python | 2026-09-06 | [folder](Medium/0056-merge-intervals/) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Python | 2026-08-27 | [folder](Medium/0074-search-a-2d-matrix/) |
-| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | 2026-06-25 | [folder](Medium/0075-sort-colors/) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | 2026-12-10 | [folder](Medium/0075-sort-colors/) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Python | 2026-08-23 | [folder](Medium/0078-subsets/) |
 | 80 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Python | 2026-08-23 | [folder](Medium/0080-remove-duplicates-from-sorted-array-ii/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | 2026-10-31 | [folder](Medium/0102-binary-tree-level-order-traversal/) |
