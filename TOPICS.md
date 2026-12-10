@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (119)
+## Array (120)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -31,6 +31,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #128 [Longest Consecutive Sequence](Medium/0128-longest-consecutive-sequence/) - Medium
 - #136 [Single Number](Easy/0136-single-number/) - Easy
 - #137 [Single Number II](Medium/0137-single-number-ii/) - Medium
+- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
 - #153 [Find Minimum in Rotated Sorted Array](Medium/0153-find-minimum-in-rotated-sorted-array/) - Medium
 - #162 [Find Peak Element](Medium/0162-find-peak-element/) - Medium
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
@@ -544,6 +545,17 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
 - #2091 [Removing Minimum and Maximum From Array](Medium/2091-removing-minimum-and-maximum-from-array/) - Medium
 
+## Dynamic Programming (8)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #55 [Jump Game](Medium/0055-jump-game/) - Medium
+- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
+- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
+- #198 [House Robber](Medium/0198-house-robber/) - Medium
+- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+
 ## Heap (Priority Queue) (8)
 
 - #23 [Merge k Sorted Lists](Hard/0023-merge-k-sorted-lists/) - Hard
@@ -554,16 +566,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
 - #1464 [Maximum Product of Two Elements in an Array](Easy/1464-maximum-product-of-two-elements-in-an-array/) - Easy
-
-## Dynamic Programming (7)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #55 [Jump Game](Medium/0055-jump-game/) - Medium
-- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
-- #198 [House Robber](Medium/0198-house-robber/) - Medium
-- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
 ## Matrix (7)
 
