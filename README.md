@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 111 | 113 |
-| Medium | 88 | 87 |
+| Easy | 111 | 114 |
+| Medium | 89 | 89 |
 | Hard | 6 | 6 |
-| **Total** | **205** | **206** |
+| **Total** | **206** | **209** |
 
-205 problem(s), 205 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-09.
-> 1 solved problem(s) are not in this repository yet.
+206 problem(s), 206 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-10.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 203 |
+| Python | 204 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -144,7 +144,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (88)</summary>
+<details><summary><b>Medium</b> (89)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -197,6 +197,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python | 2026-06-24 | [folder](Medium/0287-find-the-duplicate-number/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python | 2026-06-19 | [folder](Medium/0347-top-k-frequent-elements/) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python | 2026-08-27 | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python | 2026-12-10 | [folder](Medium/0424-longest-repeating-character-replacement/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python | 2026-08-25 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | 2026-10-10 | [folder](Medium/0707-design-linked-list/) |
