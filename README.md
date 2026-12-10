@@ -165,7 +165,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Python | 2026-10-02 | [folder](Medium/0048-rotate-image/) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Python | 2026-06-19 | [folder](Medium/0049-group-anagrams/) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Python | 2026-06-17 | [folder](Medium/0050-powx-n/) |
-| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python | 2026-06-23 | [folder](Medium/0053-maximum-subarray/) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python | 2026-12-10 | [folder](Medium/0053-maximum-subarray/) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Python | 2026-09-30 | [folder](Medium/0055-jump-game/) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Python | 2026-09-06 | [folder](Medium/0056-merge-intervals/) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Python | 2026-08-27 | [folder](Medium/0074-search-a-2d-matrix/) |
