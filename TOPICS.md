@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (118)
+## Array (119)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -89,6 +89,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
 - #1695 [Maximum Erasure Value](Medium/1695-maximum-erasure-value/) - Medium
 - #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
+- #1822 [Sign of the Product of an Array](Easy/1822-sign-of-the-product-of-an-array/) - Easy
 - #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
 - #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
 - #1920 [Build Array from Permutation](Easy/1920-build-array-from-permutation/) - Easy
@@ -211,7 +212,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Math (38)
+## Math (39)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -239,6 +240,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1344 [Angle Between Hands of a Clock](Medium/1344-angle-between-hands-of-a-clock/) - Medium
 - #1492 [The kth Factor of n](Medium/1492-the-kth-factor-of-n/) - Medium
 - #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
+- #1822 [Sign of the Product of an Array](Easy/1822-sign-of-the-product-of-an-array/) - Easy
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
 - #2119 [A Number After a Double Reversal](Easy/2119-a-number-after-a-double-reversal/) - Easy
 - #2165 [Smallest Value of the Rearranged Number](Medium/2165-smallest-value-of-the-rearranged-number/) - Medium
