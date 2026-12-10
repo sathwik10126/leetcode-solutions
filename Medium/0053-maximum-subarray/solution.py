@@ -4,11 +4,9 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        
-        run_sum,max_sum=0,max(nums)
-        for i in nums:
-            run_sum+=i
-            max_sum=max(max_sum,run_sum)
-            if run_sum<0:
-                run_sum=0
-        return max_sum
+        cs=0
+        ms=float("-inf")
+        for i in range(len(nums)):
+            cs=max(nums[i],cs+nums[i])
+            ms=max(cs,ms)
+        return ms
