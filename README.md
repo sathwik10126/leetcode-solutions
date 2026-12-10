@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 111 | 114 |
+| Easy | 112 | 114 |
 | Medium | 89 | 89 |
 | Hard | 6 | 6 |
-| **Total** | **206** | **209** |
+| **Total** | **207** | **209** |
 
-206 problem(s), 206 solution file(s) in this repository.
+207 problem(s), 207 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-10.
-> 3 solved problem(s) are not in this repository yet.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 204 |
+| Python | 205 |
 | Python3 | 2 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (111)</summary>
+<details><summary><b>Easy</b> (112)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -105,6 +105,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python | 2026-08-22 | [folder](Easy/1512-number-of-good-pairs/) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Python | 2026-12-08 | [folder](Easy/1672-richest-customer-wealth/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python | 2026-06-19 | [folder](Easy/1732-find-the-highest-altitude/) |
+| 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Python | 2026-12-10 | [folder](Easy/1822-sign-of-the-product-of-an-array/) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Python | 2026-09-26 | [folder](Easy/1832-check-if-the-sentence-is-pangram/) |
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Python | 2026-12-08 | [folder](Easy/1920-build-array-from-permutation/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | 2026-12-08 | [folder](Easy/1929-concatenation-of-array/) |
