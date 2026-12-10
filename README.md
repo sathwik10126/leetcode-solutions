@@ -7,20 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 112 | 114 |
-| Medium | 90 | 89 |
+| Medium | 91 | 89 |
 | Hard | 6 | 6 |
-| **Total** | **208** | **209** |
+| **Total** | **209** | **209** |
 
-208 problem(s), 208 solution file(s) in this repository.
+209 problem(s), 209 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-10.
-> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 205 |
-| Python3 | 3 |
+| Python3 | 4 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -145,7 +144,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (90)</summary>
+<details><summary><b>Medium</b> (91)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -208,6 +207,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Python | 2026-06-23 | [folder](Medium/0875-koko-eating-bananas/) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Python | 2026-12-09 | [folder](Medium/0904-fruit-into-baskets/) |
 | 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Python | 2026-09-11 | [folder](Medium/0912-sort-an-array/) |
+| 918 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Python3 | 2026-12-10 | [folder](Medium/0918-maximum-sum-circular-subarray/) |
 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Python | 2026-10-06 | [folder](Medium/0921-minimum-add-to-make-parentheses-valid/) |
 | 946 | [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Python | 2026-09-29 | [folder](Medium/0946-validate-stack-sequences/) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Python | 2026-12-09 | [folder](Medium/1004-max-consecutive-ones-iii/) |
