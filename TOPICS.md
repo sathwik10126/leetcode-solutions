@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (120)
+## Array (121)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -70,6 +70,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
+- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
 - #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
 - #1004 [Max Consecutive Ones III](Medium/1004-max-consecutive-ones-iii/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
@@ -463,7 +464,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
 - #3314 [Construct the Minimum Bitwise Array I](Easy/3314-construct-the-minimum-bitwise-array-i/) - Easy
 
-## Divide and Conquer (12)
+## Divide and Conquer (13)
 
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
 - #23 [Merge k Sorted Lists](Hard/0023-merge-k-sorted-lists/) - Hard
@@ -475,6 +476,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #240 [Search a 2D Matrix II](Medium/0240-search-a-2d-matrix-ii/) - Medium
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
+- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
@@ -533,6 +535,18 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
+## Dynamic Programming (9)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #55 [Jump Game](Medium/0055-jump-game/) - Medium
+- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
+- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
+- #198 [House Robber](Medium/0198-house-robber/) - Medium
+- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
+
 ## Greedy (9)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -544,17 +558,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
 - #2091 [Removing Minimum and Maximum From Array](Medium/2091-removing-minimum-and-maximum-from-array/) - Medium
-
-## Dynamic Programming (8)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #55 [Jump Game](Medium/0055-jump-game/) - Medium
-- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
-- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
-- #198 [House Robber](Medium/0198-house-robber/) - Medium
-- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
 ## Heap (Priority Queue) (8)
 
@@ -613,6 +616,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
+## Queue (4)
+
+- #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
+- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
+- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
+- #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
+
 ## Binary Search Tree (3)
 
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
@@ -630,12 +640,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2778 [Sum of Squares of Special Elements ](Easy/2778-sum-of-squares-of-special-elements/) - Easy
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
-
-## Queue (3)
-
-- #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
-- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
-- #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 
 ## Segment Tree (3)
 
@@ -716,6 +720,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Memoization (1)
 
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+
+## Monotonic Queue (1)
+
+- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
 
 ## Monotonic Stack (1)
 
