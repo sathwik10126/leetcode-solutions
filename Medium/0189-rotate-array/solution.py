@@ -5,9 +5,24 @@ class Solution(object):
         :type k: int
         :rtype: None Do not return anything, modify nums in-place instead.
         """
-        n=len(nums)
-        k=k%n
-        res=nums[n-k:n]+nums[0:n-k]
-        for i in range(n):
-            nums[i]=res[i]
-        
+        k = k % len(nums)
+        n=len(nums)-1
+        l=n-k+1
+        r=n
+        while l<r:
+            nums[l],nums[r]=nums[r],nums[l]
+            l+=1
+            r-=1
+        l=0
+        r=n-k
+        while l<r:
+            nums[l],nums[r]=nums[r],nums[l]
+            l+=1
+            r-=1
+        l=0
+        r=len(nums)-1
+        while l<r:
+            nums[l],nums[r]=nums[r],nums[l]
+            l+=1
+            r-=1
+
