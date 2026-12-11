@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (122)
+## Array (123)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -21,6 +21,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
 - #55 [Jump Game](Medium/0055-jump-game/) - Medium
 - #56 [Merge Intervals](Medium/0056-merge-intervals/) - Medium
+- #57 [Insert Interval](Medium/0057-insert-interval/) - Medium
 - #66 [Plus One](Easy/0066-plus-one/) - Easy
 - #74 [Search a 2D Matrix](Medium/0074-search-a-2d-matrix/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
