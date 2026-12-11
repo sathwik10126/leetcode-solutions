@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 112 | 115 |
+| Easy | 113 | 115 |
 | Medium | 93 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **211** | **213** |
+| **Total** | **212** | **213** |
 
-211 problem(s), 211 solution file(s) in this repository.
+212 problem(s), 212 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
-> 2 solved problem(s) are not in this repository yet.
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 204 |
-| Python3 | 7 |
+| Python3 | 8 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (112)</summary>
+<details><summary><b>Easy</b> (113)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -92,6 +92,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | 2026-10-26 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python | 2026-10-16 | [folder](Easy/0905-sort-array-by-parity/) |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Python | 2026-09-27 | [folder](Easy/1051-height-checker/) |
+| 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Python3 | 2026-12-11 | [folder](Easy/1108-defanging-an-ip-address/) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Python | 2026-11-28 | [folder](Easy/1207-unique-number-of-occurrences/) |
 | 1287 | [Element Appearing More Than 25% In Sorted Array](https://leetcode.com/problems/element-appearing-more-than-25-in-sorted-array/) | Python | 2026-09-25 | [folder](Easy/1287-element-appearing-more-than-25-in-sorted-array/) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Python | 2026-10-12 | [folder](Easy/1290-convert-binary-number-in-a-linked-list-to-integer/) |
