@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 118 | 115 |
+| Easy | 119 | 115 |
 | Medium | 93 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **217** | **213** |
+| **Total** | **218** | **213** |
 
-217 problem(s), 217 solution file(s) in this repository.
+218 problem(s), 218 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
 
 ## Languages
@@ -19,13 +19,13 @@ LeetCode solved count verified on 2026-12-11.
 | Language | Files |
 |----------|------:|
 | Python | 203 |
-| Python3 | 14 |
+| Python3 | 15 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (118)</summary>
+<details><summary><b>Easy</b> (119)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -117,6 +117,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python | 2026-06-20 | [folder](Easy/2089-find-target-indices-after-sorting-array/) |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | Python | 2026-10-03 | [folder](Easy/2119-a-number-after-a-double-reversal/) |
 | 2176 | [Count Equal and Divisible Pairs in an Array](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/) | Python | 2026-06-26 | [folder](Easy/2176-count-equal-and-divisible-pairs-in-an-array/) |
+| 2185 | [Counting Words With a Given Prefix](https://leetcode.com/problems/counting-words-with-a-given-prefix/) | Python3 | 2026-12-11 | [folder](Easy/2185-counting-words-with-a-given-prefix/) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Python | 2026-06-17 | [folder](Easy/2235-add-two-integers/) |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Python | 2026-11-16 | [folder](Easy/2243-calculate-digit-sum-of-a-string/) |
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Python | 2026-06-25 | [folder](Easy/2278-percentage-of-letter-in-string/) |
