@@ -1,15 +1,21 @@
-class Solution(object):
-    def merge(self, intervals):
-        """
-        :type intervals: List[List[int]]
-        :rtype: List[List[int]]
-        """
+class Solution:
+    def merge(self, intervals: list[list[int]]) -> list[list[int]]:
+        res=[]
         intervals.sort()
-        res = []
-        for i in range(len(intervals)):
-            if not res or res[-1][1] < intervals[i][0]:
-                res.append(intervals[i])
+        start=intervals[0][0]
+        end=intervals[0][1]
+        for i in range(1,len(intervals)):
+            if intervals[i][0]<=end:
+                end=max(end,intervals[i][1])
             else:
-                res[-1][1] = max(res[-1][1], intervals[i][1])
-
+               res.append([start,end])
+               start=intervals[i][0]
+               end=intervals[i][1]
+        res.append([start,end])
+        
+        
         return res
+            
+
+    
+        
