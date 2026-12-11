@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 119 | 115 |
+| Easy | 120 | 115 |
 | Medium | 93 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **218** | **213** |
+| **Total** | **219** | **213** |
 
-218 problem(s), 218 solution file(s) in this repository.
+219 problem(s), 219 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
 
 ## Languages
@@ -19,13 +19,13 @@ LeetCode solved count verified on 2026-12-11.
 | Language | Files |
 |----------|------:|
 | Python | 203 |
-| Python3 | 15 |
+| Python3 | 16 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (119)</summary>
+<details><summary><b>Easy</b> (120)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -89,6 +89,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python | 2026-09-12 | [folder](Easy/0704-binary-search/) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Python3 | 2026-12-11 | [folder](Easy/0709-to-lower-case/) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Python | 2026-12-08 | [folder](Easy/0724-find-pivot-index/) |
+| 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Python3 | 2026-12-11 | [folder](Easy/0796-rotate-string/) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Python | 2026-07-02 | [folder](Easy/0867-transpose-matrix/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | 2026-10-26 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python | 2026-10-16 | [folder](Easy/0905-sort-array-by-parity/) |
