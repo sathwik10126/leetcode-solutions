@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (121)
+## Array (122)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -76,6 +76,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 - #1051 [Height Checker](Easy/1051-height-checker/) - Easy
 - #1052 [Grumpy Bookstore Owner](Medium/1052-grumpy-bookstore-owner/) - Medium
+- #1109 [Corporate Flight Bookings](Medium/1109-corporate-flight-bookings/) - Medium
 - #1207 [Unique Number of Occurrences](Easy/1207-unique-number-of-occurrences/) - Easy
 - #1287 [Element Appearing More Than 25% In Sorted Array](Easy/1287-element-appearing-more-than-25-in-sorted-array/) - Easy
 - #1295 [Find Numbers with Even Number of Digits](Easy/1295-find-numbers-with-even-number-of-digits/) - Easy
@@ -431,13 +432,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
 - #2390 [Removing Stars From a String](Medium/2390-removing-stars-from-a-string/) - Medium
 
-## Prefix Sum (14)
+## Prefix Sum (15)
 
 - #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
 - #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
 - #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
 - #724 [Find Pivot Index](Easy/0724-find-pivot-index/) - Easy
 - #1004 [Max Consecutive Ones III](Medium/1004-max-consecutive-ones-iii/) - Medium
+- #1109 [Corporate Flight Bookings](Medium/1109-corporate-flight-bookings/) - Medium
 - #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
 - #1423 [Maximum Points You Can Obtain from Cards](Medium/1423-maximum-points-you-can-obtain-from-cards/) - Medium
 - #1480 [Running Sum of 1d Array](Easy/1480-running-sum-of-1d-array/) - Easy
