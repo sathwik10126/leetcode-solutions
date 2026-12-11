@@ -131,7 +131,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (50)
+## String (51)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -160,6 +160,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #504 [Base 7](Easy/0504-base-7/) - Easy
 - #557 [Reverse Words in a String III](Easy/0557-reverse-words-in-a-string-iii/) - Easy
 - #709 [To Lower Case](Easy/0709-to-lower-case/) - Easy
+- #796 [Rotate String](Easy/0796-rotate-string/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #1108 [Defanging an IP Address](Easy/1108-defanging-an-ip-address/) - Easy
 - #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
@@ -660,6 +661,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
+## String Matching (3)
+
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #796 [Rotate String](Easy/0796-rotate-string/) - Easy
+- #2185 [Counting Words With a Given Prefix](Easy/2185-counting-words-with-a-given-prefix/) - Easy
+
 ## Binary Indexed Tree (2)
 
 - #2913 [Subarrays Distinct Element Sum of Squares I](Easy/2913-subarrays-distinct-element-sum-of-squares-i/) - Easy
@@ -709,11 +716,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
-
-## String Matching (2)
-
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
-- #2185 [Counting Words With a Given Prefix](Easy/2185-counting-words-with-a-given-prefix/) - Easy
 
 ## Backtracking (1)
 
