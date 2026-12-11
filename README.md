@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 120 | 115 |
-| Medium | 93 | 92 |
+| Medium | 94 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **219** | **213** |
+| **Total** | **220** | **213** |
 
-219 problem(s), 219 solution file(s) in this repository.
+220 problem(s), 220 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
 
 ## Languages
@@ -19,7 +19,7 @@ LeetCode solved count verified on 2026-12-11.
 | Language | Files |
 |----------|------:|
 | Python | 203 |
-| Python3 | 16 |
+| Python3 | 17 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -152,7 +152,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (93)</summary>
+<details><summary><b>Medium</b> (94)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -238,6 +238,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2091 | [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array/) | Python | 2026-08-30 | [folder](Medium/2091-removing-minimum-and-maximum-from-array/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python | 2026-10-17 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string/) | Python | 2026-10-20 | [folder](Medium/2109-adding-spaces-to-a-string/) |
+| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Python3 | 2026-12-11 | [folder](Medium/2130-maximum-twin-sum-of-a-linked-list/) |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | Python | 2026-10-06 | [folder](Medium/2149-rearrange-array-elements-by-sign/) |
 | 2161 | [Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | Python | 2026-10-13 | [folder](Medium/2161-partition-array-according-to-given-pivot/) |
 | 2165 | [Smallest Value of the Rearranged Number](https://leetcode.com/problems/smallest-value-of-the-rearranged-number/) | Python | 2026-09-08 | [folder](Medium/2165-smallest-value-of-the-rearranged-number/) |
