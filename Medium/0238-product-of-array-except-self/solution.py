@@ -4,19 +4,21 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        n =len(nums)
-        answer=[1]*n
+        sp=1
+        p=[]
+        s=[]
+        ans=[0]*len(nums)
+        for i in range(len(nums)):
+            p.append(sp)
+            sp*=nums[i]
+        pp=1
+        for i in range(len(nums)-1,-1,-1):
+            s.append(pp)
+            pp*=nums[i]
 
-        prefix=1
-        for i in range(n):
-            answer[i]=prefix
-            prefix*=nums[i]
-        suffix=1
-        for i in range(n-1,-1,-1):
-            answer[i]*=suffix
-            suffix*=nums[i]
-        return answer
-
+        for i in range(len(nums)):
+            ans[i]=p[i]*s[(len(s)-1)-i]
+        return ans
        
 
             
