@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (125)
+## Array (126)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -107,6 +107,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2149 [Rearrange Array Elements by Sign](Medium/2149-rearrange-array-elements-by-sign/) - Medium
 - #2161 [Partition Array According to Given Pivot](Medium/2161-partition-array-according-to-given-pivot/) - Medium
 - #2176 [Count Equal and Divisible Pairs in an Array](Easy/2176-count-equal-and-divisible-pairs-in-an-array/) - Easy
+- #2185 [Counting Words With a Given Prefix](Easy/2185-counting-words-with-a-given-prefix/) - Easy
 - #2441 [Largest Positive Integer That Exists With Its Negative](Easy/2441-largest-positive-integer-that-exists-with-its-negative/) - Easy
 - #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
 - #2535 [Difference Between Element Sum and Digit Sum of an Array](Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) - Easy
@@ -130,7 +131,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (49)
+## String (50)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -169,6 +170,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
 - #1967 [Number of Strings That Appear as Substrings in Word](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) - Easy
 - #2109 [Adding Spaces to a String](Medium/2109-adding-spaces-to-a-string/) - Medium
+- #2185 [Counting Words With a Given Prefix](Easy/2185-counting-words-with-a-given-prefix/) - Easy
 - #2243 [Calculate Digit Sum of a String](Easy/2243-calculate-digit-sum-of-a-string/) - Easy
 - #2278 [Percentage of Letter in String](Easy/2278-percentage-of-letter-in-string/) - Easy
 - #2315 [Count Asterisks](Easy/2315-count-asterisks/) - Easy
@@ -708,6 +710,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
 
+## String Matching (2)
+
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #2185 [Counting Words With a Given Prefix](Easy/2185-counting-words-with-a-given-prefix/) - Easy
+
 ## Backtracking (1)
 
 - #78 [Subsets](Medium/0078-subsets/) - Medium
@@ -747,10 +754,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Prime Factorization (1)
 
 - #1492 [The kth Factor of n](Medium/1492-the-kth-factor-of-n/) - Medium
-
-## String Matching (1)
-
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
 
 ## Ternary Search (1)
 
