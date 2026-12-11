@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 114 | 115 |
+| Easy | 115 | 115 |
 | Medium | 93 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **213** | **213** |
+| **Total** | **214** | **213** |
 
-213 problem(s), 213 solution file(s) in this repository.
+214 problem(s), 214 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
 
 ## Languages
@@ -19,13 +19,13 @@ LeetCode solved count verified on 2026-12-11.
 | Language | Files |
 |----------|------:|
 | Python | 204 |
-| Python3 | 9 |
+| Python3 | 10 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (114)</summary>
+<details><summary><b>Easy</b> (115)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -121,6 +121,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2315 | [Count Asterisks](https://leetcode.com/problems/count-asterisks/) | Python | 2026-06-26 | [folder](Easy/2315-count-asterisks/) |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | Python | 2026-11-10 | [folder](Easy/2441-largest-positive-integer-that-exists-with-its-negative/) |
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | Python | 2026-11-11 | [folder](Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) |
+| 2678 | [Number of Senior Citizens](https://leetcode.com/problems/number-of-senior-citizens/) | Python3 | 2026-12-11 | [folder](Easy/2678-number-of-senior-citizens/) |
 | 2778 | [Sum of Squares of Special Elements ](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | Python | 2026-10-11 | [folder](Easy/2778-sum-of-squares-of-special-elements/) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Python | 2026-10-15 | [folder](Easy/2913-subarrays-distinct-element-sum-of-squares-i/) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Python | 2026-08-11 | [folder](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) |
