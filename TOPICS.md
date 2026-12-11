@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (124)
+## Array (125)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -93,6 +93,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
 - #1695 [Maximum Erasure Value](Medium/1695-maximum-erasure-value/) - Medium
 - #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
+- #1816 [Truncate Sentence](Easy/1816-truncate-sentence/) - Easy
 - #1822 [Sign of the Product of an Array](Easy/1822-sign-of-the-product-of-an-array/) - Easy
 - #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
 - #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
@@ -129,7 +130,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (46)
+## String (47)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -161,6 +162,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1108 [Defanging an IP Address](Easy/1108-defanging-an-ip-address/) - Easy
 - #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
 - #1456 [Maximum Number of Vowels in a Substring of Given Length](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) - Medium
+- #1816 [Truncate Sentence](Easy/1816-truncate-sentence/) - Easy
 - #1832 [Check if the Sentence Is Pangram](Easy/1832-check-if-the-sentence-is-pangram/) - Easy
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
