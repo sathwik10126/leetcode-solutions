@@ -18,8 +18,8 @@ LeetCode solved count verified on 2026-12-11.
 
 | Language | Files |
 |----------|------:|
-| Python | 204 |
-| Python3 | 10 |
+| Python | 203 |
+| Python3 | 11 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -67,7 +67,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Python | 2026-09-16 | [folder](Easy/0268-missing-number/) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Python | 2026-12-08 | [folder](Easy/0283-move-zeroes/) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Python | 2026-06-17 | [folder](Easy/0326-power-of-three/) |
-| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Python | 2026-08-21 | [folder](Easy/0344-reverse-string/) |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Python3 | 2026-12-11 | [folder](Easy/0344-reverse-string/) |
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Python | 2026-10-08 | [folder](Easy/0345-reverse-vowels-of-a-string/) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Python | 2026-09-14 | [folder](Easy/0349-intersection-of-two-arrays/) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Python | 2026-06-18 | [folder](Easy/0367-valid-perfect-square/) |
