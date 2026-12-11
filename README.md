@@ -7,20 +7,20 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 112 | 115 |
-| Medium | 91 | 92 |
+| Medium | 92 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **209** | **213** |
+| **Total** | **210** | **213** |
 
-209 problem(s), 209 solution file(s) in this repository.
+210 problem(s), 210 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
-> 4 solved problem(s) are not in this repository yet.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 205 |
-| Python3 | 4 |
+| Python3 | 5 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -145,7 +145,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (91)</summary>
+<details><summary><b>Medium</b> (92)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -214,6 +214,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Python | 2026-12-09 | [folder](Medium/1004-max-consecutive-ones-iii/) |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/) | Python | 2026-11-06 | [folder](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) |
 | 1052 | [Grumpy Bookstore Owner](https://leetcode.com/problems/grumpy-bookstore-owner/) | Python | 2026-09-20 | [folder](Medium/1052-grumpy-bookstore-owner/) |
+| 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Python3 | 2026-12-11 | [folder](Medium/1109-corporate-flight-bookings/) |
 | 1208 | [Get Equal Substrings Within Budget](https://leetcode.com/problems/get-equal-substrings-within-budget/) | Python | 2026-09-18 | [folder](Medium/1208-get-equal-substrings-within-budget/) |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Python | 2026-09-12 | [folder](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) |
 | 1344 | [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | Python | 2026-06-18 | [folder](Medium/1344-angle-between-hands-of-a-clock/) |
