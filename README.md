@@ -6,13 +6,14 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 112 | 114 |
-| Medium | 91 | 89 |
+| Easy | 112 | 115 |
+| Medium | 91 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **209** | **209** |
+| **Total** | **209** | **213** |
 
 209 problem(s), 209 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-10.
+LeetCode solved count verified on 2026-12-11.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
@@ -192,7 +193,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python | 2026-06-19 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Python | 2026-09-02 | [folder](Medium/0229-majority-element-ii/) |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Python | 2026-10-09 | [folder](Medium/0237-delete-node-in-a-linked-list/) |
-| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python | 2026-06-23 | [folder](Medium/0238-product-of-array-except-self/) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python | 2026-12-11 | [folder](Medium/0238-product-of-array-except-self/) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Python | 2026-08-27 | [folder](Medium/0240-search-a-2d-matrix-ii/) |
 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | Python | 2026-09-28 | [folder](Medium/0260-single-number-iii/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python | 2026-06-24 | [folder](Medium/0287-find-the-duplicate-number/) |
