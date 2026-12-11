@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 117 | 115 |
+| Easy | 118 | 115 |
 | Medium | 93 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **216** | **213** |
+| **Total** | **217** | **213** |
 
-216 problem(s), 216 solution file(s) in this repository.
+217 problem(s), 217 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
 
 ## Languages
@@ -19,13 +19,13 @@ LeetCode solved count verified on 2026-12-11.
 | Language | Files |
 |----------|------:|
 | Python | 203 |
-| Python3 | 13 |
+| Python3 | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (117)</summary>
+<details><summary><b>Easy</b> (118)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -76,6 +76,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Python | 2026-11-01 | [folder](Easy/0389-find-the-difference/) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python | 2026-09-15 | [folder](Easy/0392-is-subsequence/) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Python | 2026-12-08 | [folder](Easy/0414-third-maximum-number/) |
+| 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Python3 | 2026-12-11 | [folder](Easy/0434-number-of-segments-in-a-string/) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Python | 2026-12-08 | [folder](Easy/0448-find-all-numbers-disappeared-in-an-array/) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python | 2026-12-08 | [folder](Easy/0485-max-consecutive-ones/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | 2026-06-24 | [folder](Easy/0504-base-7/) |
