@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 115 | 115 |
+| Easy | 116 | 115 |
 | Medium | 93 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **214** | **213** |
+| **Total** | **215** | **213** |
 
-214 problem(s), 214 solution file(s) in this repository.
+215 problem(s), 215 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-11.
 
 ## Languages
@@ -19,13 +19,13 @@ LeetCode solved count verified on 2026-12-11.
 | Language | Files |
 |----------|------:|
 | Python | 203 |
-| Python3 | 11 |
+| Python3 | 12 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (115)</summary>
+<details><summary><b>Easy</b> (116)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -106,6 +106,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python | 2026-08-22 | [folder](Easy/1512-number-of-good-pairs/) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Python | 2026-12-08 | [folder](Easy/1672-richest-customer-wealth/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python | 2026-06-19 | [folder](Easy/1732-find-the-highest-altitude/) |
+| 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence/) | Python3 | 2026-12-11 | [folder](Easy/1816-truncate-sentence/) |
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Python | 2026-12-10 | [folder](Easy/1822-sign-of-the-product-of-an-array/) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Python | 2026-09-26 | [folder](Easy/1832-check-if-the-sentence-is-pangram/) |
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Python | 2026-12-08 | [folder](Easy/1920-build-array-from-permutation/) |
