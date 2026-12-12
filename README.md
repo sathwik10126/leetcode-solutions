@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 121 | 123 |
+| Easy | 122 | 123 |
 | Medium | 94 | 95 |
 | Hard | 6 | 6 |
-| **Total** | **221** | **224** |
+| **Total** | **222** | **224** |
 
-221 problem(s), 221 solution file(s) in this repository.
+222 problem(s), 222 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-12.
-> 3 solved problem(s) are not in this repository yet.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 204 |
+| Python | 205 |
 | Python3 | 17 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (121)</summary>
+<details><summary><b>Easy</b> (122)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -126,6 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | Python | 2026-12-12 | [folder](Easy/2299-strong-password-checker-ii/) |
 | 2315 | [Count Asterisks](https://leetcode.com/problems/count-asterisks/) | Python | 2026-06-26 | [folder](Easy/2315-count-asterisks/) |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | Python | 2026-11-10 | [folder](Easy/2441-largest-positive-integer-that-exists-with-its-negative/) |
+| 2490 | [Circular Sentence](https://leetcode.com/problems/circular-sentence/) | Python | 2026-12-12 | [folder](Easy/2490-circular-sentence/) |
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | Python | 2026-11-11 | [folder](Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) |
 | 2678 | [Number of Senior Citizens](https://leetcode.com/problems/number-of-senior-citizens/) | Python3 | 2026-12-11 | [folder](Easy/2678-number-of-senior-citizens/) |
 | 2710 | [Remove Trailing Zeros From a String](https://leetcode.com/problems/remove-trailing-zeros-from-a-string/) | Python3 | 2026-12-11 | [folder](Easy/2710-remove-trailing-zeros-from-a-string/) |
