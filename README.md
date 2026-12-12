@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 122 | 123 |
+| Easy | 123 | 123 |
 | Medium | 94 | 95 |
 | Hard | 6 | 6 |
-| **Total** | **222** | **224** |
+| **Total** | **223** | **224** |
 
-222 problem(s), 222 solution file(s) in this repository.
+223 problem(s), 223 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-12.
-> 2 solved problem(s) are not in this repository yet.
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 205 |
+| Python | 206 |
 | Python3 | 17 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (122)</summary>
+<details><summary><b>Easy</b> (123)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -107,6 +107,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Python | 2026-12-08 | [folder](Easy/1470-shuffle-the-array/) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Python | 2026-09-04 | [folder](Easy/1480-running-sum-of-1d-array/) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python | 2026-08-22 | [folder](Easy/1512-number-of-good-pairs/) |
+| 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string/) | Python | 2026-12-12 | [folder](Easy/1528-shuffle-string/) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Python | 2026-12-08 | [folder](Easy/1672-richest-customer-wealth/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python | 2026-06-19 | [folder](Easy/1732-find-the-highest-altitude/) |
 | 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence/) | Python3 | 2026-12-11 | [folder](Easy/1816-truncate-sentence/) |
