@@ -132,7 +132,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (54)
+## String (55)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -169,6 +169,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1528 [Shuffle String](Easy/1528-shuffle-string/) - Easy
 - #1816 [Truncate Sentence](Easy/1816-truncate-sentence/) - Easy
 - #1832 [Check if the Sentence Is Pangram](Easy/1832-check-if-the-sentence-is-pangram/) - Easy
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
 - #1967 [Number of Strings That Appear as Substrings in Word](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) - Easy
@@ -189,7 +190,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
-## Hash Table (39)
+## Hash Table (40)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -220,6 +221,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
 - #1695 [Maximum Erasure Value](Medium/1695-maximum-erasure-value/) - Medium
 - #1832 [Check if the Sentence Is Pangram](Easy/1832-check-if-the-sentence-is-pangram/) - Easy
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #2441 [Largest Positive Integer That Exists With Its Negative](Easy/2441-largest-positive-integer-that-exists-with-its-negative/) - Easy
 - #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
 - #2913 [Subarrays Distinct Element Sum of Squares I](Easy/2913-subarrays-distinct-element-sum-of-squares-i/) - Easy
@@ -412,6 +414,26 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
+## Sliding Window (17)
+
+- #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
+- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
+- #219 [Contains Duplicate II](Easy/0219-contains-duplicate-ii/) - Easy
+- #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
+- #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
+- #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
+- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
+- #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
+- #1004 [Max Consecutive Ones III](Medium/1004-max-consecutive-ones-iii/) - Medium
+- #1052 [Grumpy Bookstore Owner](Medium/1052-grumpy-bookstore-owner/) - Medium
+- #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
+- #1343 [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) - Medium
+- #1423 [Maximum Points You Can Obtain from Cards](Medium/1423-maximum-points-you-can-obtain-from-cards/) - Medium
+- #1456 [Maximum Number of Vowels in a Substring of Given Length](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) - Medium
+- #1695 [Maximum Erasure Value](Medium/1695-maximum-erasure-value/) - Medium
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
+- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
+
 ## Stack (17)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
@@ -431,25 +453,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 - #2390 [Removing Stars From a String](Medium/2390-removing-stars-from-a-string/) - Medium
-
-## Sliding Window (16)
-
-- #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
-- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
-- #219 [Contains Duplicate II](Easy/0219-contains-duplicate-ii/) - Easy
-- #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
-- #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
-- #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
-- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
-- #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
-- #1004 [Max Consecutive Ones III](Medium/1004-max-consecutive-ones-iii/) - Medium
-- #1052 [Grumpy Bookstore Owner](Medium/1052-grumpy-bookstore-owner/) - Medium
-- #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
-- #1343 [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) - Medium
-- #1423 [Maximum Points You Can Obtain from Cards](Medium/1423-maximum-points-you-can-obtain-from-cards/) - Medium
-- #1456 [Maximum Number of Vowels in a Substring of Given Length](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) - Medium
-- #1695 [Maximum Erasure Value](Medium/1695-maximum-erasure-value/) - Medium
-- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
 ## Prefix Sum (15)
 
@@ -501,6 +504,21 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
+## Counting (12)
+
+- #169 [Majority Element](Easy/0169-majority-element/) - Easy
+- #229 [Majority Element II](Medium/0229-majority-element-ii/) - Medium
+- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
+- #383 [Ransom Note](Easy/0383-ransom-note/) - Easy
+- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1394 [Find Lucky Integer in an Array](Easy/1394-find-lucky-integer-in-an-array/) - Easy
+- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
+- #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
+- #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
+- #3005 [Count Elements With Maximum Frequency](Easy/3005-count-elements-with-maximum-frequency/) - Easy
+- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+
 ## Recursion (12)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -515,20 +533,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #326 [Power of Three](Easy/0326-power-of-three/) - Easy
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
-
-## Counting (11)
-
-- #169 [Majority Element](Easy/0169-majority-element/) - Easy
-- #229 [Majority Element II](Medium/0229-majority-element-ii/) - Medium
-- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
-- #383 [Ransom Note](Easy/0383-ransom-note/) - Easy
-- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-- #1394 [Find Lucky Integer in an Array](Easy/1394-find-lucky-integer-in-an-array/) - Easy
-- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
-- #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
-- #3005 [Count Elements With Maximum Frequency](Easy/3005-count-elements-with-maximum-frequency/) - Easy
-- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
 ## Binary Tree (10)
 
