@@ -6,26 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 120 | 115 |
-| Medium | 94 | 92 |
+| Easy | 121 | 123 |
+| Medium | 94 | 95 |
 | Hard | 6 | 6 |
-| **Total** | **220** | **213** |
+| **Total** | **221** | **224** |
 
-220 problem(s), 220 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-11.
+221 problem(s), 221 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-12.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 203 |
+| Python | 204 |
 | Python3 | 17 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (120)</summary>
+<details><summary><b>Easy</b> (121)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -122,6 +123,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Python | 2026-06-17 | [folder](Easy/2235-add-two-integers/) |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Python | 2026-11-16 | [folder](Easy/2243-calculate-digit-sum-of-a-string/) |
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Python | 2026-06-25 | [folder](Easy/2278-percentage-of-letter-in-string/) |
+| 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | Python | 2026-12-12 | [folder](Easy/2299-strong-password-checker-ii/) |
 | 2315 | [Count Asterisks](https://leetcode.com/problems/count-asterisks/) | Python | 2026-06-26 | [folder](Easy/2315-count-asterisks/) |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | Python | 2026-11-10 | [folder](Easy/2441-largest-positive-integer-that-exists-with-its-negative/) |
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | Python | 2026-11-11 | [folder](Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) |
