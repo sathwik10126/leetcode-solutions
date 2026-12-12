@@ -6,27 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 123 | 123 |
+| Easy | 124 | 123 |
 | Medium | 94 | 95 |
 | Hard | 6 | 6 |
-| **Total** | **223** | **224** |
+| **Total** | **224** | **224** |
 
-223 problem(s), 223 solution file(s) in this repository.
+224 problem(s), 224 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-12.
-> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 206 |
+| Python | 207 |
 | Python3 | 17 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (123)</summary>
+<details><summary><b>Easy</b> (124)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -113,6 +112,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence/) | Python3 | 2026-12-11 | [folder](Easy/1816-truncate-sentence/) |
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Python | 2026-12-10 | [folder](Easy/1822-sign-of-the-product-of-an-array/) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Python | 2026-09-26 | [folder](Easy/1832-check-if-the-sentence-is-pangram/) |
+| 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Python | 2026-12-12 | [folder](Easy/1876-substrings-of-size-three-with-distinct-characters/) |
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Python | 2026-12-08 | [folder](Easy/1920-build-array-from-permutation/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | 2026-12-08 | [folder](Easy/1929-concatenation-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | 2026-12-12 | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
