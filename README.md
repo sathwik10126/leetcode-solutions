@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 124 | 123 |
+| Easy | 125 | 123 |
 | Medium | 94 | 95 |
 | Hard | 6 | 6 |
-| **Total** | **224** | **224** |
+| **Total** | **225** | **224** |
 
-224 problem(s), 224 solution file(s) in this repository.
+225 problem(s), 225 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-12.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 207 |
+| Python | 208 |
 | Python3 | 17 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (124)</summary>
+<details><summary><b>Easy</b> (125)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -89,6 +89,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python | 2026-09-12 | [folder](Easy/0704-binary-search/) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Python3 | 2026-12-11 | [folder](Easy/0709-to-lower-case/) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Python | 2026-12-08 | [folder](Easy/0724-find-pivot-index/) |
+| 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Python | 2026-12-12 | [folder](Easy/0771-jewels-and-stones/) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Python3 | 2026-12-11 | [folder](Easy/0796-rotate-string/) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Python | 2026-07-02 | [folder](Easy/0867-transpose-matrix/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | 2026-10-26 | [folder](Easy/0876-middle-of-the-linked-list/) |
