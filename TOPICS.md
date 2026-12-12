@@ -132,7 +132,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (55)
+## String (56)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -161,6 +161,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #504 [Base 7](Easy/0504-base-7/) - Easy
 - #557 [Reverse Words in a String III](Easy/0557-reverse-words-in-a-string-iii/) - Easy
 - #709 [To Lower Case](Easy/0709-to-lower-case/) - Easy
+- #771 [Jewels and Stones](Easy/0771-jewels-and-stones/) - Easy
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #1108 [Defanging an IP Address](Easy/1108-defanging-an-ip-address/) - Easy
@@ -190,7 +191,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
-## Hash Table (40)
+## Hash Table (41)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -215,6 +216,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #448 [Find All Numbers Disappeared in an Array](Easy/0448-find-all-numbers-disappeared-in-an-array/) - Easy
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
+- #771 [Jewels and Stones](Easy/0771-jewels-and-stones/) - Easy
 - #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
 - #1207 [Unique Number of Occurrences](Easy/1207-unique-number-of-occurrences/) - Easy
 - #1394 [Find Lucky Integer in an Array](Easy/1394-find-lucky-integer-in-an-array/) - Easy
