@@ -6,11 +6,9 @@ class Solution(object):
         :rtype: int
         """
         c=0
-
-        x=word
         for i in patterns:
-            if i in x:
-                c+=+1
+            if i in word:
+                c+=1
         return c
 
         
