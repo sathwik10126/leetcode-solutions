@@ -131,7 +131,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (52)
+## String (53)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -177,6 +177,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2299 [Strong Password Checker II](Easy/2299-strong-password-checker-ii/) - Easy
 - #2315 [Count Asterisks](Easy/2315-count-asterisks/) - Easy
 - #2390 [Removing Stars From a String](Medium/2390-removing-stars-from-a-string/) - Medium
+- #2490 [Circular Sentence](Easy/2490-circular-sentence/) - Easy
 - #2678 [Number of Senior Citizens](Easy/2678-number-of-senior-citizens/) - Easy
 - #2710 [Remove Trailing Zeros From a String](Easy/2710-remove-trailing-zeros-from-a-string/) - Easy
 - #3110 [Score of a String](Easy/3110-score-of-a-string/) - Easy
