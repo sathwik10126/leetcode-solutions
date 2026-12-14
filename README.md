@@ -7,20 +7,20 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 126 | 128 |
-| Medium | 95 | 96 |
+| Medium | 96 | 96 |
 | Hard | 6 | 6 |
-| **Total** | **227** | **230** |
+| **Total** | **228** | **230** |
 
-227 problem(s), 227 solution file(s) in this repository.
+228 problem(s), 228 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-14.
-> 3 solved problem(s) are not in this repository yet.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 208 |
-| Python3 | 19 |
+| Python3 | 20 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -159,7 +159,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (95)</summary>
+<details><summary><b>Medium</b> (96)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -238,6 +238,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python | 2026-10-23 | [folder](Medium/1441-build-an-array-with-stack-operations/) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Python | 2026-12-09 | [folder](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) |
 | 1492 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | Python | 2026-11-15 | [folder](Medium/1492-the-kth-factor-of-n/) |
+| 1658 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | Python3 | 2026-12-14 | [folder](Medium/1658-minimum-operations-to-reduce-x-to-zero/) |
 | 1695 | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | Python | 2026-09-17 | [folder](Medium/1695-maximum-erasure-value/) |
 | 1833 | [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/) | Python | 2026-06-21 | [folder](Medium/1833-maximum-ice-cream-bars/) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Python | 2026-06-28 | [folder](Medium/1846-maximum-element-after-decreasing-and-rearranging/) |
