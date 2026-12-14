@@ -133,7 +133,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (56)
+## String (57)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -158,6 +158,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
 - #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
 - #434 [Number of Segments in a String](Easy/0434-number-of-segments-in-a-string/) - Easy
+- #443 [String Compression](Medium/0443-string-compression/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #504 [Base 7](Easy/0504-base-7/) - Easy
 - #557 [Reverse Words in a String III](Easy/0557-reverse-words-in-a-string-iii/) - Easy
@@ -278,7 +279,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Two Pointers (34)
+## Two Pointers (35)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -304,6 +305,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #345 [Reverse Vowels of a String](Easy/0345-reverse-vowels-of-a-string/) - Easy
 - #349 [Intersection of Two Arrays](Easy/0349-intersection-of-two-arrays/) - Easy
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #443 [String Compression](Medium/0443-string-compression/) - Medium
 - #557 [Reverse Words in a String III](Easy/0557-reverse-words-in-a-string-iii/) - Easy
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
