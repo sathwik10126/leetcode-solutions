@@ -7,20 +7,20 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 126 | 128 |
-| Medium | 94 | 96 |
+| Medium | 95 | 96 |
 | Hard | 6 | 6 |
-| **Total** | **226** | **230** |
+| **Total** | **227** | **230** |
 
-226 problem(s), 226 solution file(s) in this repository.
+227 problem(s), 227 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-14.
-> 4 solved problem(s) are not in this repository yet.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 208 |
-| Python3 | 18 |
+| Python3 | 19 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -159,7 +159,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (94)</summary>
+<details><summary><b>Medium</b> (95)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -215,6 +215,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python | 2026-06-19 | [folder](Medium/0347-top-k-frequent-elements/) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python | 2026-08-27 | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python | 2026-12-10 | [folder](Medium/0424-longest-repeating-character-replacement/) |
+| 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Python3 | 2026-12-14 | [folder](Medium/0443-string-compression/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python | 2026-08-25 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | 2026-10-10 | [folder](Medium/0707-design-linked-list/) |
