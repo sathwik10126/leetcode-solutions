@@ -6,21 +6,21 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 126 | 128 |
-| Medium | 96 | 96 |
+| Easy | 126 | 129 |
+| Medium | 97 | 98 |
 | Hard | 6 | 6 |
-| **Total** | **228** | **230** |
+| **Total** | **229** | **233** |
 
-228 problem(s), 228 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-14.
-> 2 solved problem(s) are not in this repository yet.
+229 problem(s), 229 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-15.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 208 |
-| Python3 | 20 |
+| Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -159,7 +159,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (96)</summary>
+<details><summary><b>Medium</b> (97)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -187,6 +187,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | 2026-12-10 | [folder](Medium/0075-sort-colors/) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Python | 2026-08-23 | [folder](Medium/0078-subsets/) |
 | 80 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Python | 2026-08-23 | [folder](Medium/0080-remove-duplicates-from-sorted-array-ii/) |
+| 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | 2026-12-15 | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | 2026-10-31 | [folder](Medium/0102-binary-tree-level-order-traversal/) |
 | 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Python | 2026-10-31 | [folder](Medium/0107-binary-tree-level-order-traversal-ii/) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Python | 2026-08-27 | [folder](Medium/0128-longest-consecutive-sequence/) |
