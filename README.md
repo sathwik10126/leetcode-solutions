@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 126 | 130 |
-| Medium | 99 | 99 |
+| Medium | 100 | 99 |
 | Hard | 6 | 6 |
-| **Total** | **231** | **235** |
+| **Total** | **232** | **235** |
 
-231 problem(s), 231 solution file(s) in this repository.
+232 problem(s), 232 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-15.
-> 4 solved problem(s) are not in this repository yet.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 210 |
+| Python | 211 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -159,7 +159,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (99)</summary>
+<details><summary><b>Medium</b> (100)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -215,6 +215,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Python | 2026-08-27 | [folder](Medium/0240-search-a-2d-matrix-ii/) |
 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | Python | 2026-09-28 | [folder](Medium/0260-single-number-iii/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python | 2026-06-24 | [folder](Medium/0287-find-the-duplicate-number/) |
+| 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Python | 2026-12-15 | [folder](Medium/0328-odd-even-linked-list/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python | 2026-06-19 | [folder](Medium/0347-top-k-frequent-elements/) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python | 2026-08-27 | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python | 2026-12-10 | [folder](Medium/0424-longest-repeating-character-replacement/) |
