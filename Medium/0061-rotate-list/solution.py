@@ -27,12 +27,13 @@ class Solution(object):
             prev=temp
             temp=temp.next
             i+=1
-        l1=prev
-        l2=temp
+    
+        
+        prev.next=None
         last=temp
         while last.next:
             last=last.next
         last.next=head
-        l1.next=None
+    
 
-        return l2
+        return temp
