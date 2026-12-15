@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 126 | 129 |
-| Medium | 97 | 98 |
+| Easy | 126 | 130 |
+| Medium | 98 | 99 |
 | Hard | 6 | 6 |
-| **Total** | **229** | **233** |
+| **Total** | **230** | **235** |
 
-229 problem(s), 229 solution file(s) in this repository.
+230 problem(s), 230 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-15.
-> 4 solved problem(s) are not in this repository yet.
+> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 208 |
+| Python | 209 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -159,7 +159,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (97)</summary>
+<details><summary><b>Medium</b> (98)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -183,6 +183,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Python | 2026-09-30 | [folder](Medium/0055-jump-game/) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Python3 | 2026-12-11 | [folder](Medium/0056-merge-intervals/) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Python3 | 2026-12-11 | [folder](Medium/0057-insert-interval/) |
+| 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Python | 2026-12-15 | [folder](Medium/0061-rotate-list/) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Python | 2026-08-27 | [folder](Medium/0074-search-a-2d-matrix/) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | 2026-12-10 | [folder](Medium/0075-sort-colors/) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Python | 2026-08-23 | [folder](Medium/0078-subsets/) |
