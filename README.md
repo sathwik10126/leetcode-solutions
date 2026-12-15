@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 126 | 130 |
-| Medium | 100 | 99 |
+| Medium | 101 | 99 |
 | Hard | 6 | 6 |
-| **Total** | **232** | **235** |
+| **Total** | **233** | **235** |
 
-232 problem(s), 232 solution file(s) in this repository.
+233 problem(s), 233 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-15.
-> 3 solved problem(s) are not in this repository yet.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 211 |
+| Python | 212 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -159,7 +159,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (100)</summary>
+<details><summary><b>Medium</b> (101)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -188,6 +188,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | 2026-12-10 | [folder](Medium/0075-sort-colors/) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Python | 2026-08-23 | [folder](Medium/0078-subsets/) |
 | 80 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Python | 2026-08-23 | [folder](Medium/0080-remove-duplicates-from-sorted-array-ii/) |
+| 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Python | 2026-12-15 | [folder](Medium/0082-remove-duplicates-from-sorted-list-ii/) |
 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | Python | 2026-12-15 | [folder](Medium/0086-partition-list/) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | 2026-12-15 | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | 2026-10-31 | [folder](Medium/0102-binary-tree-level-order-traversal/) |
