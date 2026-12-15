@@ -424,7 +424,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Linked List (17)
+## Linked List (18)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
@@ -432,6 +432,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #23 [Merge k Sorted Lists](Hard/0023-merge-k-sorted-lists/) - Hard
 - #25 [Reverse Nodes in k-Group](Hard/0025-reverse-nodes-in-k-group/) - Hard
 - #83 [Remove Duplicates from Sorted List](Easy/0083-remove-duplicates-from-sorted-list/) - Easy
+- #92 [Reverse Linked List II](Medium/0092-reverse-linked-list-ii/) - Medium
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #160 [Intersection of Two Linked Lists](Easy/0160-intersection-of-two-linked-lists/) - Easy
