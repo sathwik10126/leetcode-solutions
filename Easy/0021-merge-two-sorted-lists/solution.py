@@ -10,25 +10,18 @@ class Solution(object):
         :type list2: Optional[ListNode]
         :rtype: Optional[ListNode]
         """ 
-        r=[]
-        temp1=list1
-        temp2=list2
-        while temp1:
-            r.append(temp1.val)
-            temp1 = temp1.next
-        while temp2:
-            r.append(temp2.val)
-            temp2 = temp2.next
-        r.sort(reverse=True)
-        head=None
-        for i in r:
-            result=ListNode(i)
-            if head==None:
-                head=result
+        result=ListNode(0)
+        curr=result
+        while list1 and list2:
+            if list1.val<list2.val:
+                curr.next=list1
+                list1=list1.next
             else:
-                result.next=head
-                head=result
-        return head
-
-
-        
+                curr.next=list2
+                list2=list2.next
+            curr=curr.next
+        if list1:
+            curr.next=list1
+        else:
+            curr.next=list2
+        return result.next
