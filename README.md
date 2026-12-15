@@ -194,7 +194,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Python | 2026-10-31 | [folder](Medium/0107-binary-tree-level-order-traversal-ii/) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Python | 2026-08-27 | [folder](Medium/0128-longest-consecutive-sequence/) |
 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii/) | Python | 2026-08-31 | [folder](Medium/0137-single-number-ii/) |
-| 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Python | 2026-10-17 | [folder](Medium/0142-linked-list-cycle-ii/) |
+| 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Python | 2026-12-15 | [folder](Medium/0142-linked-list-cycle-ii/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python | 2026-11-21 | [folder](Medium/0143-reorder-list/) |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Python | 2026-06-26 | [folder](Medium/0151-reverse-words-in-a-string/) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Python3 | 2026-12-10 | [folder](Medium/0152-maximum-product-subarray/) |
