@@ -281,7 +281,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Two Pointers (37)
+## Two Pointers (38)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -293,6 +293,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #61 [Rotate List](Medium/0061-rotate-list/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #80 [Remove Duplicates from Sorted Array II](Medium/0080-remove-duplicates-from-sorted-array-ii/) - Medium
+- #82 [Remove Duplicates from Sorted List II](Medium/0082-remove-duplicates-from-sorted-list-ii/) - Medium
 - #86 [Partition List](Medium/0086-partition-list/) - Medium
 - #88 [Merge Sorted Array](Easy/0088-merge-sorted-array/) - Easy
 - #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
@@ -382,7 +383,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
-## Linked List (21)
+## Linked List (22)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
@@ -390,6 +391,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #23 [Merge k Sorted Lists](Hard/0023-merge-k-sorted-lists/) - Hard
 - #25 [Reverse Nodes in k-Group](Hard/0025-reverse-nodes-in-k-group/) - Hard
 - #61 [Rotate List](Medium/0061-rotate-list/) - Medium
+- #82 [Remove Duplicates from Sorted List II](Medium/0082-remove-duplicates-from-sorted-list-ii/) - Medium
 - #83 [Remove Duplicates from Sorted List](Easy/0083-remove-duplicates-from-sorted-list/) - Easy
 - #86 [Partition List](Medium/0086-partition-list/) - Medium
 - #92 [Reverse Linked List II](Medium/0092-reverse-linked-list-ii/) - Medium
