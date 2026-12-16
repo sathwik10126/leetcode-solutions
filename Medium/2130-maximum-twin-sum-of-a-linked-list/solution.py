@@ -1,22 +1,31 @@
 # Definition for singly-linked list.
-# class ListNode:
+# class ListNode(object):
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-class Solution:
-    def pairSum(self, head: ListNode | None) -> int:
-        s=[]
-        temp=head
+class Solution(object):
+    def pairSum(self, head):
+        """
+        :type head: Optional[ListNode]
+        :rtype: int
+        """
+        slow=head
+        fast=head
+        while fast and fast.next:
+            slow=slow.next
+            fast=fast.next.next
+        temp = slow
+        prev=None
         while temp:
-            s.append(temp.val)
-            temp=temp.next
-        l=0
-        r=len(s)-1
+            nxt=temp.next
+            temp.next=prev
+            prev=temp
+            temp=nxt
+        first=head
+        second=prev
         ms=0
-        while l<r:
-            su=s[l]+s[r]
-            ms=max(ms,su)
-            l+=1
-            r-=1
+        while first and second:
+            ms=max(ms,first.val+second.val)
+            first=first.next
+            second=second.next
         return ms
-
