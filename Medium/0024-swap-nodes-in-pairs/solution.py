@@ -6,15 +6,13 @@
 class Solution:
     def swapPairs(self, head: ListNode | None) -> ListNode | None:
         
-        if head==None:
+        if head==None or head.next==None:
             return head
-        if head.next==None:
-            return head
+        
         dummy=ListNode(None)
         dummy.next=head
         prev=dummy
-        
-        
+
         while prev.next  and prev.next.next:
             first=prev.next
             second=prev.next.next
