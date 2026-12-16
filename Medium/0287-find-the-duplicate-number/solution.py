@@ -4,10 +4,16 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        seen=set()
-        for i in nums:
-            if i in seen:
-                return i
-            else:
-                seen.add(i)
-                
+        slow=0
+        fast=0
+        while True:
+            slow=nums[slow]
+            fast=nums[nums[fast]]
+            if slow==fast:
+                break
+        slow=0
+        while slow!=fast:
+            slow=nums[slow]
+            fast=nums[fast]
+        return slow
+        
