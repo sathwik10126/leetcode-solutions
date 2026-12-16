@@ -383,12 +383,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
-## Linked List (22)
+## Linked List (23)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
 - #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
 - #23 [Merge k Sorted Lists](Hard/0023-merge-k-sorted-lists/) - Hard
+- #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
 - #25 [Reverse Nodes in k-Group](Hard/0025-reverse-nodes-in-k-group/) - Hard
 - #61 [Rotate List](Medium/0061-rotate-list/) - Medium
 - #82 [Remove Duplicates from Sorted List II](Medium/0082-remove-duplicates-from-sorted-list-ii/) - Medium
@@ -523,6 +524,22 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
+## Recursion (13)
+
+- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
+- #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
+- #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
+- #25 [Reverse Nodes in k-Group](Hard/0025-reverse-nodes-in-k-group/) - Hard
+- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #206 [Reverse Linked List](Easy/0206-reverse-linked-list/) - Easy
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
+- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
+
 ## Counting (12)
 
 - #169 [Majority Element](Easy/0169-majority-element/) - Easy
@@ -537,21 +554,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
 - #3005 [Count Elements With Maximum Frequency](Easy/3005-count-elements-with-maximum-frequency/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
-
-## Recursion (12)
-
-- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
-- #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
-- #25 [Reverse Nodes in k-Group](Hard/0025-reverse-nodes-in-k-group/) - Hard
-- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #206 [Reverse Linked List](Easy/0206-reverse-linked-list/) - Easy
-- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
-- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-- #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
 
 ## Binary Tree (10)
 
