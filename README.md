@@ -190,7 +190,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 80 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Python | 2026-08-23 | [folder](Medium/0080-remove-duplicates-from-sorted-array-ii/) |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Python | 2026-12-15 | [folder](Medium/0082-remove-duplicates-from-sorted-list-ii/) |
 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | Python | 2026-12-15 | [folder](Medium/0086-partition-list/) |
-| 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | 2026-12-15 | [folder](Medium/0092-reverse-linked-list-ii/) |
+| 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | 2026-12-16 | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | 2026-10-31 | [folder](Medium/0102-binary-tree-level-order-traversal/) |
 | 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Python | 2026-10-31 | [folder](Medium/0107-binary-tree-level-order-traversal-ii/) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Python | 2026-08-27 | [folder](Medium/0128-longest-consecutive-sequence/) |
