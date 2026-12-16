@@ -134,7 +134,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (57)
+## String (58)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -166,6 +166,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #709 [To Lower Case](Easy/0709-to-lower-case/) - Easy
 - #771 [Jewels and Stones](Easy/0771-jewels-and-stones/) - Easy
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #1108 [Defanging an IP Address](Easy/1108-defanging-an-ip-address/) - Easy
 - #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
@@ -281,7 +282,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Two Pointers (38)
+## Two Pointers (39)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -312,6 +313,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
 - #443 [String Compression](Medium/0443-string-compression/) - Medium
 - #557 [Reverse Words in a String III](Easy/0557-reverse-words-in-a-string-iii/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
@@ -409,12 +411,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
-## Simulation (19)
+## Simulation (20)
 
 - #43 [Multiply Strings](Medium/0043-multiply-strings/) - Medium
 - #67 [Add Binary](Easy/0067-add-binary/) - Easy
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
 - #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
 - #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
@@ -453,7 +456,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Stack (17)
+## Stack (18)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -465,6 +468,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
