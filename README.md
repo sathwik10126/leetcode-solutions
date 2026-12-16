@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 126 | 130 |
+| Easy | 127 | 130 |
 | Medium | 102 | 103 |
 | Hard | 6 | 6 |
-| **Total** | **234** | **239** |
+| **Total** | **235** | **239** |
 
-234 problem(s), 234 solution file(s) in this repository.
+235 problem(s), 235 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-16.
-> 5 solved problem(s) are not in this repository yet.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 213 |
+| Python | 214 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (126)</summary>
+<details><summary><b>Easy</b> (127)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -92,6 +92,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Python | 2026-12-08 | [folder](Easy/0724-find-pivot-index/) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Python | 2026-12-12 | [folder](Easy/0771-jewels-and-stones/) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Python3 | 2026-12-11 | [folder](Easy/0796-rotate-string/) |
+| 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python | 2026-12-16 | [folder](Easy/0844-backspace-string-compare/) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Python | 2026-07-02 | [folder](Easy/0867-transpose-matrix/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | 2026-10-26 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python | 2026-10-16 | [folder](Easy/0905-sort-array-by-parity/) |
