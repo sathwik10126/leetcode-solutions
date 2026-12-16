@@ -8,7 +8,7 @@
 
 | Language | File | Solved on | Runtime | Memory |
 |----------|------|-----------|---------|--------|
-| Python3 | [solution.py](solution.py) | 2026-12-16 | 0 ms | 19.3 MB |
+| Python3 | [solution.py](solution.py) | 2026-12-16 | 44 ms | 19.3 MB |
 
 ## Topics
 
