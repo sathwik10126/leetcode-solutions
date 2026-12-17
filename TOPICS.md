@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (130)
+## Array (131)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -60,6 +60,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
 - #485 [Max Consecutive Ones](Easy/0485-max-consecutive-ones/) - Easy
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
 - #605 [Can Place Flowers](Easy/0605-can-place-flowers/) - Easy
 - #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
@@ -417,7 +418,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
-## Stack (22)
+## Stack (23)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -429,6 +430,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
@@ -707,6 +709,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
 
+## Monotonic Stack (3)
+
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
+- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
+
 ## Segment Tree (3)
 
 - #2913 [Subarrays Distinct Element Sum of Squares I](Easy/2913-subarrays-distinct-element-sum-of-squares-i/) - Easy
@@ -738,11 +746,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-
-## Monotonic Stack (2)
-
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
-- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
 ## Number Theory (2)
 
