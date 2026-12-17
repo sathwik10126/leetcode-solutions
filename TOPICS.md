@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (129)
+## Array (130)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -59,6 +59,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #448 [Find All Numbers Disappeared in an Array](Easy/0448-find-all-numbers-disappeared-in-an-array/) - Easy
 - #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
 - #485 [Max Consecutive Ones](Easy/0485-max-consecutive-ones/) - Easy
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #605 [Can Place Flowers](Easy/0605-can-place-flowers/) - Easy
 - #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
@@ -198,7 +199,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
-## Hash Table (42)
+## Hash Table (43)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -223,6 +224,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #448 [Find All Numbers Disappeared in an Array](Easy/0448-find-all-numbers-disappeared-in-an-array/) - Easy
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #480 [Sliding Window Median](Hard/0480-sliding-window-median/) - Hard
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #771 [Jewels and Stones](Easy/0771-jewels-and-stones/) - Easy
 - #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
 - #1207 [Unique Number of Occurrences](Easy/1207-unique-number-of-occurrences/) - Easy
@@ -415,7 +417,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
-## Stack (21)
+## Stack (22)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -426,6 +428,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
 - #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
@@ -736,6 +739,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
+## Monotonic Stack (2)
+
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
+
 ## Number Theory (2)
 
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
@@ -788,10 +796,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Monotonic Queue (1)
 
 - #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
-
-## Monotonic Stack (1)
-
-- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
 ## Newton's Method (1)
 
