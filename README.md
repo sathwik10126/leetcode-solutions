@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 131 | 131 |
-| Medium | 102 | 104 |
+| Medium | 103 | 104 |
 | Hard | 6 | 6 |
-| **Total** | **239** | **241** |
+| **Total** | **240** | **241** |
 
-239 problem(s), 239 solution file(s) in this repository.
+240 problem(s), 240 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-17.
-> 2 solved problem(s) are not in this repository yet.
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 218 |
+| Python | 219 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -164,7 +164,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (102)</summary>
+<details><summary><b>Medium</b> (103)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -228,6 +228,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python | 2026-12-10 | [folder](Medium/0424-longest-repeating-character-replacement/) |
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Python3 | 2026-12-14 | [folder](Medium/0443-string-compression/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python | 2026-08-25 | [folder](Medium/0451-sort-characters-by-frequency/) |
+| 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Python | 2026-12-17 | [folder](Medium/0503-next-greater-element-ii/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | 2026-10-10 | [folder](Medium/0707-design-linked-list/) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python | 2026-09-18 | [folder](Medium/0713-subarray-product-less-than-k/) |
