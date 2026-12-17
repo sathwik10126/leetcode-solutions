@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 127 | 130 |
-| Medium | 102 | 103 |
+| Easy | 128 | 131 |
+| Medium | 102 | 104 |
 | Hard | 6 | 6 |
-| **Total** | **235** | **239** |
+| **Total** | **236** | **241** |
 
-235 problem(s), 235 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-16.
-> 4 solved problem(s) are not in this repository yet.
+236 problem(s), 236 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-17.
+> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 214 |
+| Python | 215 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (127)</summary>
+<details><summary><b>Easy</b> (128)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -96,6 +96,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Python | 2026-07-02 | [folder](Easy/0867-transpose-matrix/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | 2026-10-26 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python | 2026-10-16 | [folder](Easy/0905-sort-array-by-parity/) |
+| 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Python | 2026-12-17 | [folder](Easy/1021-remove-outermost-parentheses/) |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Python | 2026-09-27 | [folder](Easy/1051-height-checker/) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Python3 | 2026-12-11 | [folder](Easy/1108-defanging-an-ip-address/) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Python | 2026-11-28 | [folder](Easy/1207-unique-number-of-occurrences/) |
