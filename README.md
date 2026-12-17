@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 130 | 131 |
+| Easy | 131 | 131 |
 | Medium | 102 | 104 |
 | Hard | 6 | 6 |
-| **Total** | **238** | **241** |
+| **Total** | **239** | **241** |
 
-238 problem(s), 238 solution file(s) in this repository.
+239 problem(s), 239 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-17.
-> 3 solved problem(s) are not in this repository yet.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 217 |
+| Python | 218 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (130)</summary>
+<details><summary><b>Easy</b> (131)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -80,6 +80,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Python3 | 2026-12-11 | [folder](Easy/0434-number-of-segments-in-a-string/) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Python | 2026-12-08 | [folder](Easy/0448-find-all-numbers-disappeared-in-an-array/) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python | 2026-12-08 | [folder](Easy/0485-max-consecutive-ones/) |
+| 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Python | 2026-12-17 | [folder](Easy/0496-next-greater-element-i/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | 2026-06-24 | [folder](Easy/0504-base-7/) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python | 2026-06-17 | [folder](Easy/0509-fibonacci-number/) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Python | 2026-09-01 | [folder](Easy/0557-reverse-words-in-a-string-iii/) |
