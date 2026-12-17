@@ -1,10 +1,8 @@
-from collections import deque
-
 class MinStack(object):
 
     def __init__(self):
-        self.sub = deque()
-        self.min_sub = deque()
+        self.sub = []
+        self.min_sub = []
 
     def push(self, value):
         self.sub.append(value)
