@@ -8,18 +8,17 @@
 |------------|-----------------:|--------------------:|
 | Easy | 131 | 131 |
 | Medium | 103 | 104 |
-| Hard | 6 | 6 |
-| **Total** | **240** | **241** |
+| Hard | 7 | 6 |
+| **Total** | **241** | **241** |
 
-240 problem(s), 240 solution file(s) in this repository.
+241 problem(s), 241 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-17.
-> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 219 |
+| Python | 220 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -274,7 +273,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-### Hard (6)
+### Hard (7)
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -282,6 +281,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Python | 2026-10-08 | [folder](Hard/0023-merge-k-sorted-lists/) |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Python | 2026-11-24 | [folder](Hard/0025-reverse-nodes-in-k-group/) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Python | 2026-09-14 | [folder](Hard/0041-first-missing-positive/) |
+| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Python | 2026-12-17 | [folder](Hard/0084-largest-rectangle-in-histogram/) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Python | 2026-06-24 | [folder](Hard/0224-basic-calculator/) |
 | 480 | [Sliding Window Median](https://leetcode.com/problems/sliding-window-median/) | Python3 | 2026-09-13 | [folder](Hard/0480-sliding-window-median/) |
 
