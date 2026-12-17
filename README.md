@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 129 | 131 |
+| Easy | 130 | 131 |
 | Medium | 102 | 104 |
 | Hard | 6 | 6 |
-| **Total** | **237** | **241** |
+| **Total** | **238** | **241** |
 
-237 problem(s), 237 solution file(s) in this repository.
+238 problem(s), 238 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-17.
-> 4 solved problem(s) are not in this repository yet.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 216 |
+| Python | 217 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (129)</summary>
+<details><summary><b>Easy</b> (130)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -122,6 +122,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Python | 2026-12-08 | [folder](Easy/1920-build-array-from-permutation/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | 2026-12-08 | [folder](Easy/1929-concatenation-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | 2026-12-12 | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
+| 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | Python | 2026-12-17 | [folder](Easy/2000-reverse-prefix-of-word/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python | 2026-11-21 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python | 2026-06-20 | [folder](Easy/2089-find-target-indices-after-sorting-array/) |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | Python | 2026-10-03 | [folder](Easy/2119-a-number-after-a-double-reversal/) |
