@@ -13,17 +13,16 @@ class Solution(object):
         """
         result=[]
         def preorder(node1,node2):
-            if not node1 and not node2:  
+            if node1 is None and node2 is None:
                 return
             if not node1 or not node2:
                 result.append(False)
                 return
             result.append(node1.val==node2.val)
+            preorder(node1.right,node2.right)
             preorder(node1.left,node2.left)
-            preorder(node1.right,node2.right) 
         preorder(p,q)
         if False in result:
             return False
         else:
-            return True 
-        
+            return True
