@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 131 | 135 |
+| Easy | 132 | 135 |
 | Medium | 103 | 105 |
 | Hard | 8 | 7 |
-| **Total** | **242** | **247** |
+| **Total** | **243** | **247** |
 
-242 problem(s), 242 solution file(s) in this repository.
+243 problem(s), 243 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-18.
-> 5 solved problem(s) are not in this repository yet.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 221 |
+| Python | 222 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (131)</summary>
+<details><summary><b>Easy</b> (132)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -113,6 +113,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Python | 2026-09-04 | [folder](Easy/1480-running-sum-of-1d-array/) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python | 2026-08-22 | [folder](Easy/1512-number-of-good-pairs/) |
 | 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string/) | Python | 2026-12-12 | [folder](Easy/1528-shuffle-string/) |
+| 1544 | [Make The String Great](https://leetcode.com/problems/make-the-string-great/) | Python | 2026-12-18 | [folder](Easy/1544-make-the-string-great/) |
 | 1652 | [Defuse the Bomb](https://leetcode.com/problems/defuse-the-bomb/) | Python3 | 2026-12-14 | [folder](Easy/1652-defuse-the-bomb/) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Python | 2026-12-08 | [folder](Easy/1672-richest-customer-wealth/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python | 2026-06-19 | [folder](Easy/1732-find-the-highest-altitude/) |
