@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 132 | 135 |
+| Easy | 133 | 135 |
 | Medium | 103 | 105 |
 | Hard | 8 | 7 |
-| **Total** | **243** | **247** |
+| **Total** | **244** | **247** |
 
-243 problem(s), 243 solution file(s) in this repository.
+244 problem(s), 244 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-18.
-> 4 solved problem(s) are not in this repository yet.
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 222 |
+| Python | 223 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (132)</summary>
+<details><summary><b>Easy</b> (133)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -83,6 +83,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Python | 2026-12-17 | [folder](Easy/0496-next-greater-element-i/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | 2026-06-24 | [folder](Easy/0504-base-7/) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python | 2026-06-17 | [folder](Easy/0509-fibonacci-number/) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Python | 2026-12-18 | [folder](Easy/0543-diameter-of-binary-tree/) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Python | 2026-09-01 | [folder](Easy/0557-reverse-words-in-a-string-iii/) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Python | 2026-12-08 | [folder](Easy/0605-can-place-flowers/) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python | 2026-12-08 | [folder](Easy/0643-maximum-average-subarray-i/) |
