@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (132)
+## Array (133)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -16,6 +16,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #35 [Search Insert Position](Easy/0035-search-insert-position/) - Easy
 - #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
 - #41 [First Missing Positive](Hard/0041-first-missing-positive/) - Hard
+- #42 [Trapping Rain Water](Hard/0042-trapping-rain-water/) - Hard
 - #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
@@ -247,7 +248,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Two Pointers (40)
+## Two Pointers (41)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -256,6 +257,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #26 [Remove Duplicates from Sorted Array](Easy/0026-remove-duplicates-from-sorted-array/) - Easy
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #42 [Trapping Rain Water](Hard/0042-trapping-rain-water/) - Hard
 - #61 [Rotate List](Medium/0061-rotate-list/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #80 [Remove Duplicates from Sorted Array II](Medium/0080-remove-duplicates-from-sorted-array-ii/) - Medium
@@ -366,6 +368,34 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
+## Stack (25)
+
+- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
+- #42 [Trapping Rain Water](Hard/0042-trapping-rain-water/) - Hard
+- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
+- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
+- #155 [Min Stack](Medium/0155-min-stack/) - Medium
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
+- #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
+- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
+- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
+- #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
+- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
+- #1021 [Remove Outermost Parentheses](Easy/1021-remove-outermost-parentheses/) - Easy
+- #1047 [Remove All Adjacent Duplicates In String](Easy/1047-remove-all-adjacent-duplicates-in-string/) - Easy
+- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
+- #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
+- #2000 [Reverse Prefix of Word](Easy/2000-reverse-prefix-of-word/) - Easy
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
+- #2390 [Removing Stars From a String](Medium/2390-removing-stars-from-a-string/) - Medium
+
 ## Binary Search (24)
 
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -392,33 +422,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1208 [Get Equal Substrings Within Budget](Medium/1208-get-equal-substrings-within-budget/) - Medium
 - #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
-
-## Stack (24)
-
-- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
-- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
-- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
-- #155 [Min Stack](Medium/0155-min-stack/) - Medium
-- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
-- #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
-- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
-- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
-- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
-- #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
-- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
-- #1021 [Remove Outermost Parentheses](Easy/1021-remove-outermost-parentheses/) - Easy
-- #1047 [Remove All Adjacent Duplicates In String](Easy/1047-remove-all-adjacent-duplicates-in-string/) - Easy
-- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
-- #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
-- #2000 [Reverse Prefix of Word](Easy/2000-reverse-prefix-of-word/) - Easy
-- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
-- #2390 [Removing Stars From a String](Medium/2390-removing-stars-from-a-string/) - Medium
 
 ## Linked List (23)
 
@@ -586,6 +589,19 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
+## Dynamic Programming (10)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #42 [Trapping Rain Water](Hard/0042-trapping-rain-water/) - Hard
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #55 [Jump Game](Medium/0055-jump-game/) - Medium
+- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
+- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
+- #198 [House Robber](Medium/0198-house-robber/) - Medium
+- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
+
 ## Tree (10)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -598,18 +614,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
-
-## Dynamic Programming (9)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #55 [Jump Game](Medium/0055-jump-game/) - Medium
-- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
-- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
-- #198 [House Robber](Medium/0198-house-robber/) - Medium
-- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
 
 ## Greedy (9)
 
@@ -652,6 +656,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
 - #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
 
+## Monotonic Stack (5)
+
+- #42 [Trapping Rain Water](Hard/0042-trapping-rain-water/) - Hard
+- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
+- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
+
 ## Breadth-First Search (4)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -679,13 +691,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
-
-## Monotonic Stack (4)
-
-- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
-- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
-- #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
 ## Queue (4)
 
