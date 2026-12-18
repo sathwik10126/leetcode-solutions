@@ -6,19 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 131 | 131 |
-| Medium | 103 | 104 |
-| Hard | 7 | 6 |
-| **Total** | **241** | **241** |
+| Easy | 131 | 135 |
+| Medium | 103 | 105 |
+| Hard | 8 | 7 |
+| **Total** | **242** | **247** |
 
-241 problem(s), 241 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-17.
+242 problem(s), 242 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-18.
+> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 220 |
+| Python | 221 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -273,7 +274,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-### Hard (7)
+### Hard (8)
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -281,6 +282,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Python | 2026-10-08 | [folder](Hard/0023-merge-k-sorted-lists/) |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Python | 2026-11-24 | [folder](Hard/0025-reverse-nodes-in-k-group/) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Python | 2026-09-14 | [folder](Hard/0041-first-missing-positive/) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Python | 2026-12-18 | [folder](Hard/0042-trapping-rain-water/) |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Python | 2026-12-17 | [folder](Hard/0084-largest-rectangle-in-histogram/) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Python | 2026-06-24 | [folder](Hard/0224-basic-calculator/) |
 | 480 | [Sliding Window Median](https://leetcode.com/problems/sliding-window-median/) | Python3 | 2026-09-13 | [folder](Hard/0480-sliding-window-median/) |
