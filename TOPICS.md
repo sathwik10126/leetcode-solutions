@@ -138,7 +138,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## String (62)
+## String (63)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -198,6 +198,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2710 [Remove Trailing Zeros From a String](Easy/2710-remove-trailing-zeros-from-a-string/) - Easy
 - #3110 [Score of a String](Easy/3110-score-of-a-string/) - Easy
 - #3210 [Find the Encrypted String](Easy/3210-find-the-encrypted-string/) - Easy
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3498 [Reverse Degree of a String](Easy/3498-reverse-degree-of-a-string/) - Easy
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
@@ -515,7 +516,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
-## Bit Manipulation (13)
+## Bit Manipulation (14)
 
 - #29 [Divide Two Integers](Medium/0029-divide-two-integers/) - Medium
 - #67 [Add Binary](Easy/0067-add-binary/) - Easy
@@ -529,6 +530,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 - #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3314 [Construct the Minimum Bitwise Array I](Easy/3314-construct-the-minimum-bitwise-array-i/) - Easy
 
 ## Divide and Conquer (13)
@@ -740,6 +742,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
 - #2185 [Counting Words With a Given Prefix](Easy/2185-counting-words-with-a-given-prefix/) - Easy
 
+## Backtracking (2)
+
+- #78 [Subsets](Medium/0078-subsets/) - Medium
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+
 ## Binary Indexed Tree (2)
 
 - #2913 [Subarrays Distinct Element Sum of Squares I](Easy/2913-subarrays-distinct-element-sum-of-squares-i/) - Easy
@@ -784,10 +791,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
-
-## Backtracking (1)
-
-- #78 [Subsets](Medium/0078-subsets/) - Medium
 
 ## Boyer–Moore String-Search Algorithm (1)
 
