@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 133 | 135 |
-| Medium | 103 | 105 |
-| Hard | 8 | 7 |
-| **Total** | **244** | **247** |
+| Easy | 133 | 137 |
+| Medium | 104 | 105 |
+| Hard | 8 | 8 |
+| **Total** | **245** | **250** |
 
-244 problem(s), 244 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-18.
-> 3 solved problem(s) are not in this repository yet.
+245 problem(s), 245 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-19.
+> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 223 |
+| Python | 224 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -166,7 +166,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (103)</summary>
+<details><summary><b>Medium</b> (104)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -268,6 +268,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | Python | 2026-10-05 | [folder](Medium/2390-removing-stars-from-a-string/) |
 | 2442 | [Count Number of Distinct Integers After Reverse Operations](https://leetcode.com/problems/count-number-of-distinct-integers-after-reverse-operations/) | Python | 2026-06-26 | [folder](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) |
 | 2640 | [Find the Score of All Prefixes of an Array](https://leetcode.com/problems/find-the-score-of-all-prefixes-of-an-array/) | Python | 2026-07-01 | [folder](Medium/2640-find-the-score-of-all-prefixes-of-an-array/) |
+| 3211 | [Generate Binary Strings Without Adjacent Zeros](https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/) | Python | 2026-12-19 | [folder](Medium/3211-generate-binary-strings-without-adjacent-zeros/) |
 | 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | Python | 2026-08-24 | [folder](Medium/3517-smallest-palindromic-rearrangement-i/) |
 | 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | Python | 2026-06-16 | [folder](Medium/3612-process-string-with-special-operations-i/) |
 | 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i/) | Python | 2026-06-25 | [folder](Medium/3737-count-subarrays-with-majority-element-i/) |
