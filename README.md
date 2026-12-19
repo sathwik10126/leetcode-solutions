@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 133 | 137 |
+| Easy | 134 | 137 |
 | Medium | 104 | 105 |
 | Hard | 8 | 8 |
-| **Total** | **245** | **250** |
+| **Total** | **246** | **250** |
 
-245 problem(s), 245 solution file(s) in this repository.
+246 problem(s), 246 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-19.
-> 5 solved problem(s) are not in this repository yet.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 224 |
+| Python | 225 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (133)</summary>
+<details><summary><b>Easy</b> (134)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -124,6 +124,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Python | 2026-12-12 | [folder](Easy/1876-substrings-of-size-three-with-distinct-characters/) |
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Python | 2026-12-08 | [folder](Easy/1920-build-array-from-permutation/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | 2026-12-08 | [folder](Easy/1929-concatenation-of-array/) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Python | 2026-12-19 | [folder](Easy/1961-check-if-string-is-a-prefix-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | 2026-12-12 | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
 | 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | Python | 2026-12-17 | [folder](Easy/2000-reverse-prefix-of-word/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python | 2026-11-21 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
