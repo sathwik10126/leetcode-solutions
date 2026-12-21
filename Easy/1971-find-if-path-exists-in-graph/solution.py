@@ -12,17 +12,18 @@ class Solution(object):
             adj[x].append(y)
             adj[y].append(x)
         visited=[False]*n
-        res=[]
-        def dfs(start,visited,adj):
+        
+        def dfs(start,end,visited,adj):
             if visited[start]==True:
                 return
+            if start==end:
+                return True
             visited[start]=True
-            res.append(start)
             for i in adj[start]:
                 if visited[i]!=True:
-                    dfs(i,visited,adj)
-        d=dfs(source,visited,adj)
-        if destination in res:
-            return True
-        else:
+                    if dfs(i,end,visited,adj):
+                        return True
             return False
+        d=dfs(source,destination,visited,adj)
+        return d
+           
