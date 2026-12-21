@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 135 | 138 |
-| Medium | 104 | 106 |
+| Medium | 105 | 106 |
 | Hard | 8 | 8 |
-| **Total** | **247** | **252** |
+| **Total** | **248** | **252** |
 
-247 problem(s), 247 solution file(s) in this repository.
+248 problem(s), 248 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-21.
-> 5 solved problem(s) are not in this repository yet.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 226 |
+| Python | 227 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -168,7 +168,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (104)</summary>
+<details><summary><b>Medium</b> (105)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -233,6 +233,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Python3 | 2026-12-14 | [folder](Medium/0443-string-compression/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python | 2026-08-25 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Python | 2026-12-17 | [folder](Medium/0503-next-greater-element-ii/) |
+| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Python | 2026-12-21 | [folder](Medium/0547-number-of-provinces/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | 2026-10-10 | [folder](Medium/0707-design-linked-list/) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python | 2026-09-18 | [folder](Medium/0713-subarray-product-less-than-k/) |
