@@ -7,16 +7,10 @@ class Solution(object):
         :type destination: int
         :rtype: bool
         """
-        class Graph:
-            def __init__(self,vertices):
-                self.v=vertices
-                self.adj=[[] for i in range(self.v)]
-            def addedge(self,x,y):
-                self.adj[x].append(y)
-                self.adj[y].append(x)
-        g1=Graph(n)
-        for i in edges:
-            g1.addedge(i[0],i[1])
+        adj=[[] for i in range(n+1)]
+        for x,y in edges:
+            adj[x].append(y)
+            adj[y].append(x)
         visited=[False]*n
         res=[]
         def dfs(start,visited,adj):
@@ -26,8 +20,8 @@ class Solution(object):
             res.append(start)
             for i in adj[start]:
                 if visited[i]!=True:
-                    dfs(i,visited,g1.adj)
-        d=dfs(source,visited,g1.adj)
+                    dfs(i,visited,adj)
+        d=dfs(source,visited,adj)
         if destination in res:
             return True
         else:
