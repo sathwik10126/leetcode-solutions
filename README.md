@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 134 | 137 |
-| Medium | 104 | 105 |
+| Easy | 135 | 138 |
+| Medium | 104 | 106 |
 | Hard | 8 | 8 |
-| **Total** | **246** | **250** |
+| **Total** | **247** | **252** |
 
-246 problem(s), 246 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-19.
-> 4 solved problem(s) are not in this repository yet.
+247 problem(s), 247 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-21.
+> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 225 |
+| Python | 226 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (134)</summary>
+<details><summary><b>Easy</b> (135)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -126,6 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | 2026-12-08 | [folder](Easy/1929-concatenation-of-array/) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Python | 2026-12-19 | [folder](Easy/1961-check-if-string-is-a-prefix-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | 2026-12-12 | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Python | 2026-12-21 | [folder](Easy/1971-find-if-path-exists-in-graph/) |
 | 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | Python | 2026-12-17 | [folder](Easy/2000-reverse-prefix-of-word/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python | 2026-11-21 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python | 2026-06-20 | [folder](Easy/2089-find-target-indices-after-sorting-array/) |
