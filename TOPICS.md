@@ -647,6 +647,16 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
 - #1464 [Maximum Product of Two Elements in an Array](Easy/1464-maximum-product-of-two-elements-in-an-array/) - Easy
 
+## Depth-First Search (7)
+
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
+- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
+- #543 [Diameter of Binary Tree](Easy/0543-diameter-of-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Matrix (7)
 
 - #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
@@ -657,14 +667,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
 - #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
 
-## Depth-First Search (6)
+## Breadth-First Search (5)
 
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
-- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
-- #543 [Diameter of Binary Tree](Easy/0543-diameter-of-binary-tree/) - Easy
+- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Monotonic Stack (5)
 
@@ -673,13 +682,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
-
-## Breadth-First Search (4)
-
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
-- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
 
 ## Bucket Sort (4)
 
@@ -795,6 +797,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
 
+## Union-Find (2)
+
+- #128 [Longest Consecutive Sequence](Medium/0128-longest-consecutive-sequence/) - Medium
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Boyer–Moore String-Search Algorithm (1)
 
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
@@ -806,6 +813,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Game Theory (1)
 
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
+
+## Graph Theory (1)
+
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Knuth–Morris–Pratt Algorithm (1)
 
@@ -850,10 +861,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Trie (1)
 
 - #14 [Longest Common Prefix](Easy/0014-longest-common-prefix/) - Easy
-
-## Union-Find (1)
-
-- #128 [Longest Consecutive Sequence](Medium/0128-longest-consecutive-sequence/) - Medium
 
 ## Z Algorithm (1)
 
