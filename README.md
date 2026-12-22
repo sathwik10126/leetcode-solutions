@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 136 | 139 |
+| Easy | 137 | 139 |
 | Medium | 106 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **250** | **255** |
+| **Total** | **251** | **255** |
 
-250 problem(s), 250 solution file(s) in this repository.
+251 problem(s), 251 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-22.
-> 5 solved problem(s) are not in this repository yet.
+> 4 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 229 |
+| Python | 230 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (136)</summary>
+<details><summary><b>Easy</b> (137)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -165,6 +165,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | Python | 2026-08-12 | [folder](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels/) | Python | 2026-08-26 | [folder](Easy/3856-trim-trailing-vowels/) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Python | 2026-09-03 | [folder](Easy/3875-construct-uniform-parity-array-i/) |
+| 3898 | [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex/) | Python | 2026-12-22 | [folder](Easy/3898-find-the-degree-of-each-vertex/) |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) | Python | 2026-09-05 | [folder](Easy/3903-smallest-stable-index-i/) |
 
 </details>
