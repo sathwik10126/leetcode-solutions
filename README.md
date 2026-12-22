@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 137 | 139 |
-| Medium | 108 | 108 |
+| Medium | 109 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **253** | **255** |
+| **Total** | **254** | **255** |
 
-253 problem(s), 253 solution file(s) in this repository.
+254 problem(s), 254 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-22.
-> 2 solved problem(s) are not in this repository yet.
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 232 |
+| Python | 233 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -170,7 +170,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (108)</summary>
+<details><summary><b>Medium</b> (109)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -241,6 +241,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | 2026-10-10 | [folder](Medium/0707-design-linked-list/) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python | 2026-09-18 | [folder](Medium/0713-subarray-product-less-than-k/) |
+| 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Python | 2026-12-22 | [folder](Medium/0802-find-eventual-safe-states/) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Python | 2026-12-21 | [folder](Medium/0841-keys-and-rooms/) |
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Python | 2026-06-20 | [folder](Medium/0852-peak-index-in-a-mountain-array/) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Python | 2026-06-23 | [folder](Medium/0875-koko-eating-bananas/) |
