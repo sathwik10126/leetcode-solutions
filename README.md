@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 138 | 139 |
+| Easy | 139 | 139 |
 | Medium | 111 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **257** | **255** |
+| **Total** | **258** | **255** |
 
-257 problem(s), 257 solution file(s) in this repository.
+258 problem(s), 258 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-22.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 236 |
+| Python | 237 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (138)</summary>
+<details><summary><b>Easy</b> (139)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -78,6 +78,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Python | 2026-12-08 | [folder](Easy/0414-third-maximum-number/) |
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Python3 | 2026-12-11 | [folder](Easy/0434-number-of-segments-in-a-string/) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Python | 2026-12-08 | [folder](Easy/0448-find-all-numbers-disappeared-in-an-array/) |
+| 463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | Python | 2026-12-22 | [folder](Easy/0463-island-perimeter/) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python | 2026-12-08 | [folder](Easy/0485-max-consecutive-ones/) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Python | 2026-12-17 | [folder](Easy/0496-next-greater-element-i/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | 2026-06-24 | [folder](Easy/0504-base-7/) |
