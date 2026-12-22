@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 137 | 139 |
-| Medium | 107 | 108 |
+| Medium | 108 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **252** | **255** |
+| **Total** | **253** | **255** |
 
-252 problem(s), 252 solution file(s) in this repository.
+253 problem(s), 253 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-22.
-> 3 solved problem(s) are not in this repository yet.
+> 2 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 231 |
+| Python | 232 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -170,7 +170,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (107)</summary>
+<details><summary><b>Medium</b> (108)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -222,6 +222,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Python | 2026-11-05 | [folder](Medium/0198-house-robber/) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python | 2026-12-22 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python | 2026-09-04 | [folder](Medium/0209-minimum-size-subarray-sum/) |
+| 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Python | 2026-12-22 | [folder](Medium/0210-course-schedule-ii/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python | 2026-06-19 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Python | 2026-09-02 | [folder](Medium/0229-majority-element-ii/) |
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Python | 2026-10-09 | [folder](Medium/0237-delete-node-in-a-linked-list/) |
