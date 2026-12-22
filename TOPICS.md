@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (136)
+## Array (137)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -43,6 +43,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #179 [Largest Number](Medium/0179-largest-number/) - Medium
 - #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #198 [House Robber](Medium/0198-house-robber/) - Medium
+- #200 [Number of Islands](Medium/0200-number-of-islands/) - Medium
 - #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
 - #217 [Contains Duplicate](Easy/0217-contains-duplicate/) - Easy
@@ -538,13 +539,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3314 [Construct the Minimum Bitwise Array I](Easy/3314-construct-the-minimum-bitwise-array-i/) - Easy
 
-## Depth-First Search (13)
+## Depth-First Search (14)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
 - #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
 - #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
+- #200 [Number of Islands](Medium/0200-number-of-islands/) - Medium
 - #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
 - #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
 - #543 [Diameter of Binary Tree](Easy/0543-diameter-of-binary-tree/) - Easy
@@ -586,6 +588,21 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
 
+## Breadth-First Search (12)
+
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
+- #200 [Number of Islands](Medium/0200-number-of-islands/) - Medium
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
+- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
+- #733 [Flood Fill](Easy/0733-flood-fill/) - Easy
+- #802 [Find Eventual Safe States](Medium/0802-find-eventual-safe-states/) - Medium
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Counting (12)
 
 - #169 [Majority Element](Easy/0169-majority-element/) - Easy
@@ -615,20 +632,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
-## Breadth-First Search (11)
-
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
-- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
-- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
-- #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
-- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
-- #733 [Flood Fill](Easy/0733-flood-fill/) - Easy
-- #802 [Find Eventual Safe States](Medium/0802-find-eventual-safe-states/) - Medium
-- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-
 ## Tree (11)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -656,6 +659,19 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 - #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
 
+## Matrix (10)
+
+- #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
+- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
+- #74 [Search a 2D Matrix](Medium/0074-search-a-2d-matrix/) - Medium
+- #200 [Number of Islands](Medium/0200-number-of-islands/) - Medium
+- #240 [Search a 2D Matrix II](Medium/0240-search-a-2d-matrix-ii/) - Medium
+- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
+- #733 [Flood Fill](Easy/0733-flood-fill/) - Easy
+- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
+- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
+
 ## Greedy (9)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -667,18 +683,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
 - #2091 [Removing Minimum and Maximum From Array](Medium/2091-removing-minimum-and-maximum-from-array/) - Medium
-
-## Matrix (9)
-
-- #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
-- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
-- #74 [Search a 2D Matrix](Medium/0074-search-a-2d-matrix/) - Medium
-- #240 [Search a 2D Matrix II](Medium/0240-search-a-2d-matrix-ii/) - Medium
-- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
-- #733 [Flood Fill](Easy/0733-flood-fill/) - Easy
-- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
-- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
-- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
 ## Graph Theory (8)
 
@@ -738,6 +742,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 
+## Union-Find (4)
+
+- #128 [Longest Consecutive Sequence](Medium/0128-longest-consecutive-sequence/) - Medium
+- #200 [Number of Islands](Medium/0200-number-of-islands/) - Medium
+- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Binary Search Tree (3)
 
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
@@ -779,12 +790,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
 - #210 [Course Schedule II](Medium/0210-course-schedule-ii/) - Medium
 - #802 [Find Eventual Safe States](Medium/0802-find-eventual-safe-states/) - Medium
-
-## Union-Find (3)
-
-- #128 [Longest Consecutive Sequence](Medium/0128-longest-consecutive-sequence/) - Medium
-- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Backtracking (2)
 
