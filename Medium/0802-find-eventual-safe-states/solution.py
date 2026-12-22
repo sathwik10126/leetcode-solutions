@@ -12,9 +12,13 @@ class Solution(object):
         for i in range(len(graph)):
             for n in graph[i]:
                 adj[n].append(i)
+    
         degree = [0] * len(graph)
-        for i in range(len(graph)):
-            degree[i] = len(graph[i])
+        for i in adj:
+            for j in i:
+                degree[j]+=1
+
+    
         for i in range(len(graph)):
             if degree[i]==0:
                 q.append(i)
