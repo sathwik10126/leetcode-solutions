@@ -6,27 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 135 | 138 |
-| Medium | 106 | 106 |
+| Easy | 136 | 139 |
+| Medium | 106 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **249** | **252** |
+| **Total** | **250** | **255** |
 
-249 problem(s), 249 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-21.
-> 3 solved problem(s) are not in this repository yet.
+250 problem(s), 250 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-22.
+> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 228 |
+| Python | 229 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (135)</summary>
+<details><summary><b>Easy</b> (136)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -118,6 +118,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1652 | [Defuse the Bomb](https://leetcode.com/problems/defuse-the-bomb/) | Python3 | 2026-12-14 | [folder](Easy/1652-defuse-the-bomb/) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Python | 2026-12-08 | [folder](Easy/1672-richest-customer-wealth/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python | 2026-06-19 | [folder](Easy/1732-find-the-highest-altitude/) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Python | 2026-12-22 | [folder](Easy/1791-find-center-of-star-graph/) |
 | 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence/) | Python3 | 2026-12-11 | [folder](Easy/1816-truncate-sentence/) |
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Python | 2026-12-10 | [folder](Easy/1822-sign-of-the-product-of-an-array/) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Python | 2026-09-26 | [folder](Easy/1832-check-if-the-sentence-is-pangram/) |
