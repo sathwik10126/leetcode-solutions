@@ -701,6 +701,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
 
+## Graph Theory (4)
+
+- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Merge Sort (4)
 
 - #23 [Merge k Sorted Lists](Hard/0023-merge-k-sorted-lists/) - Hard
@@ -738,12 +745,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2778 [Sum of Squares of Special Elements ](Easy/2778-sum-of-squares-of-special-elements/) - Easy
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
-
-## Graph Theory (3)
-
-- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
-- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Segment Tree (3)
 
