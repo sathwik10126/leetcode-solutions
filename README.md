@@ -6,27 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 137 | 139 |
+| Easy | 138 | 139 |
 | Medium | 109 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **254** | **255** |
+| **Total** | **255** | **255** |
 
-254 problem(s), 254 solution file(s) in this repository.
+255 problem(s), 255 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-22.
-> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 233 |
+| Python | 234 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (137)</summary>
+<details><summary><b>Easy</b> (138)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -92,6 +91,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python | 2026-09-12 | [folder](Easy/0704-binary-search/) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Python3 | 2026-12-11 | [folder](Easy/0709-to-lower-case/) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Python | 2026-12-08 | [folder](Easy/0724-find-pivot-index/) |
+| 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Python | 2026-12-22 | [folder](Easy/0733-flood-fill/) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Python | 2026-12-12 | [folder](Easy/0771-jewels-and-stones/) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Python3 | 2026-12-11 | [folder](Easy/0796-rotate-string/) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python | 2026-12-16 | [folder](Easy/0844-backspace-string-compare/) |
