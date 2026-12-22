@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (134)
+## Array (135)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -136,6 +136,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 - #3903 [Smallest Stable Index I](Easy/3903-smallest-stable-index-i/) - Easy
 - #4011 [Count Subarrays With Even Odd Ratio I](Medium/4011-count-subarrays-with-even-odd-ratio-i/) - Medium
 
@@ -659,6 +660,17 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #912 [Sort an Array](Medium/0912-sort-an-array/) - Medium
 - #1464 [Maximum Product of Two Elements in an Array](Easy/1464-maximum-product-of-two-elements-in-an-array/) - Easy
 
+## Matrix (8)
+
+- #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
+- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
+- #74 [Search a 2D Matrix](Medium/0074-search-a-2d-matrix/) - Medium
+- #240 [Search a 2D Matrix II](Medium/0240-search-a-2d-matrix-ii/) - Medium
+- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
+- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
+- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
+
 ## Breadth-First Search (7)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -669,15 +681,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
-## Matrix (7)
+## Graph Theory (5)
 
-- #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
-- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
-- #74 [Search a 2D Matrix](Medium/0074-search-a-2d-matrix/) - Medium
-- #240 [Search a 2D Matrix II](Medium/0240-search-a-2d-matrix-ii/) - Medium
-- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
-- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
-- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
+- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
 ## Monotonic Stack (5)
 
@@ -700,13 +710,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1051 [Height Checker](Easy/1051-height-checker/) - Easy
 - #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
-
-## Graph Theory (4)
-
-- #547 [Number of Provinces](Medium/0547-number-of-provinces/) - Medium
-- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Merge Sort (4)
 
