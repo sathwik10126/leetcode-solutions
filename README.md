@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 138 | 139 |
-| Medium | 109 | 108 |
+| Medium | 110 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **255** | **255** |
+| **Total** | **256** | **255** |
 
-255 problem(s), 255 solution file(s) in this repository.
+256 problem(s), 256 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-22.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 234 |
+| Python | 235 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -170,7 +170,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (109)</summary>
+<details><summary><b>Medium</b> (110)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -220,6 +220,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 179 | [Largest Number](https://leetcode.com/problems/largest-number/) | Python | 2026-09-07 | [folder](Medium/0179-largest-number/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python | 2026-12-10 | [folder](Medium/0189-rotate-array/) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Python | 2026-11-05 | [folder](Medium/0198-house-robber/) |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Python | 2026-12-22 | [folder](Medium/0200-number-of-islands/) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python | 2026-12-22 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python | 2026-09-04 | [folder](Medium/0209-minimum-size-subarray-sum/) |
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Python | 2026-12-22 | [folder](Medium/0210-course-schedule-ii/) |
