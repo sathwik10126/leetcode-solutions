@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 138 | 139 |
-| Medium | 110 | 108 |
+| Medium | 111 | 108 |
 | Hard | 8 | 8 |
-| **Total** | **256** | **255** |
+| **Total** | **257** | **255** |
 
-256 problem(s), 256 solution file(s) in this repository.
+257 problem(s), 257 solution file(s) in this repository.
 LeetCode solved count verified on 2026-12-22.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 235 |
+| Python | 236 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -170,7 +170,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (110)</summary>
+<details><summary><b>Medium</b> (111)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -239,6 +239,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python | 2026-08-25 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Python | 2026-12-17 | [folder](Medium/0503-next-greater-element-ii/) |
 | 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Python | 2026-12-21 | [folder](Medium/0547-number-of-provinces/) |
+| 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Python | 2026-12-22 | [folder](Medium/0695-max-area-of-island/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | 2026-11-05 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | 2026-10-10 | [folder](Medium/0707-design-linked-list/) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python | 2026-09-18 | [folder](Medium/0713-subarray-product-less-than-k/) |
