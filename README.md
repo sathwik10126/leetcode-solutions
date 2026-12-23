@@ -6,26 +6,27 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 139 | 139 |
-| Medium | 111 | 108 |
+| Easy | 140 | 143 |
+| Medium | 111 | 113 |
 | Hard | 8 | 8 |
-| **Total** | **258** | **255** |
+| **Total** | **259** | **264** |
 
-258 problem(s), 258 solution file(s) in this repository.
-LeetCode solved count verified on 2026-12-22.
+259 problem(s), 259 solution file(s) in this repository.
+LeetCode solved count verified on 2026-12-23.
+> 5 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 237 |
+| Python | 238 |
 | Python3 | 21 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (139)</summary>
+<details><summary><b>Easy</b> (140)</summary>
 
 | # | Problem | Language(s) | Solved on | Link |
 |---|---------|-------------|-----------|------|
@@ -42,6 +43,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Python | 2026-06-27 | [folder](Easy/0066-plus-one/) |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Python | 2026-06-27 | [folder](Easy/0067-add-binary/) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Python | 2026-06-20 | [folder](Easy/0069-sqrtx/) |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Python | 2026-12-23 | [folder](Easy/0070-climbing-stairs/) |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Python | 2026-06-27 | [folder](Easy/0083-remove-duplicates-from-sorted-list/) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Python | 2026-12-08 | [folder](Easy/0088-merge-sorted-array/) |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Python | 2026-06-27 | [folder](Easy/0094-binary-tree-inorder-traversal/) |
