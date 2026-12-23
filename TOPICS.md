@@ -302,7 +302,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2441 [Largest Positive Integer That Exists With Its Negative](Easy/2441-largest-positive-integer-that-exists-with-its-negative/) - Easy
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Math (39)
+## Math (40)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -314,6 +314,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #66 [Plus One](Easy/0066-plus-one/) - Easy
 - #67 [Add Binary](Easy/0067-add-binary/) - Easy
 - #69 [Sqrt(x)](Easy/0069-sqrtx/) - Easy
+- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
 - #172 [Factorial Trailing Zeroes](Medium/0172-factorial-trailing-zeroes/) - Medium
 - #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
@@ -653,6 +654,20 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
 
+## Dynamic Programming (11)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #42 [Trapping Rain Water](Hard/0042-trapping-rain-water/) - Hard
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #55 [Jump Game](Medium/0055-jump-game/) - Medium
+- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
+- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
+- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
+- #198 [House Robber](Medium/0198-house-robber/) - Medium
+- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
+
 ## Tree (11)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -666,19 +681,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #1008 [Construct Binary Search Tree from Preorder Traversal](Medium/1008-construct-binary-search-tree-from-preorder-traversal/) - Medium
-
-## Dynamic Programming (10)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #42 [Trapping Rain Water](Hard/0042-trapping-rain-water/) - Hard
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #55 [Jump Game](Medium/0055-jump-game/) - Medium
-- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
-- #152 [Maximum Product Subarray](Medium/0152-maximum-product-subarray/) - Medium
-- #198 [House Robber](Medium/0198-house-robber/) - Medium
-- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-- #918 [Maximum Sum Circular Subarray](Medium/0918-maximum-sum-circular-subarray/) - Medium
 
 ## Greedy (9)
 
@@ -825,6 +827,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
+## Memoization (2)
+
+- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+
 ## Number Theory (2)
 
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
@@ -877,10 +884,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Manacher (1)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-
-## Memoization (1)
-
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
 ## Monotonic Queue (1)
 
